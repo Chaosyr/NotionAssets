@@ -3,16 +3,16 @@
     "type": "Sigil",
     "items": [
         {
-            "internalName": "Disentomb",
-            "name": "Disentomb",
-            "description": "During your play step, you can pay 1 bone to search 1 “Skeleton” from your side deck to your hand.",
-            "category": "Activated Sigils"
-        },
-        {
             "internalName": "Repulsive",
             "name": "Repulsive",
             "description": "If an opposing card would attack this card, negate that attack.",
             "category": "Blocking"
+        },
+        {
+            "internalName": "Disentomb",
+            "name": "Disentomb",
+            "description": "During your play step, you can pay 1 bone to search 1 “Skeleton” from your side deck to your hand.",
+            "category": "Activated Sigils"
         },
         {
             "internalName": "Skeletal Horde",
@@ -105,16 +105,16 @@
             "category": "Blocking"
         },
         {
-            "internalName": "Bonehorn",
-            "name": "Bonehorn",
-            "description": "During your play step, you can pay 1 energy to gain 3 bones. This card can only do this once per turn.",
-            "category": "Activated Sigils"
-        },
-        {
             "internalName": "Puppet Master",
             "name": "Puppet Master",
             "description": "While this card is on the field, the Brittle sigil will not activate. Any “Brittle” cards past their due will instantly perish.",
             "category": "Strange Oddities"
+        },
+        {
+            "internalName": "Bonehorn",
+            "name": "Bonehorn",
+            "description": "During your play step, you can pay 1 energy to gain 3 bones. This card can only do this once per turn.",
+            "category": "Activated Sigils"
         },
         {
             "internalName": "Buff When Powered",
@@ -171,6 +171,12 @@
             "category": "Latch"
         },
         {
+            "internalName": "Gems When Powered (Orange)",
+            "name": "Gems When Powered",
+            "description": "While this card is part of a circuit, it provides 1 Ruby Gem.",
+            "category": "Conduit"
+        },
+        {
             "internalName": "Upgrade",
             "name": "Upgrade",
             "description": "During your play step, you can pay 4 bones to increase the health and power of this card by 1. If this card has 5 power or health, this effect cannot be used.",
@@ -181,12 +187,6 @@
             "name": "Ironsides",
             "description": "This card is immune to all damage that does not come from the space directly opposing it.",
             "category": "Blocking"
-        },
-        {
-            "internalName": "Gems When Powered (Orange)",
-            "name": "Gems When Powered",
-            "description": "While this card is part of a circuit, it provides 1 Ruby Gem.",
-            "category": "Conduit"
         },
         {
             "internalName": "Temporary Breach",
@@ -231,16 +231,16 @@
             "category": "Conduit"
         },
         {
-            "internalName": "Overcharged",
-            "name": "Overcharged",
-            "description": "When this card is played, it’s owner’s energy is replenished to it’s maximum.",
-            "category": "Cost-Based"
-        },
-        {
             "internalName": "Master When Powered (Orlu)",
             "name": "Master When Powered",
             "description": "While this card is part of a circuit, it provides 1 Ruby and Sapphire gem.",
             "category": "Conduit"
+        },
+        {
+            "internalName": "Overcharged",
+            "name": "Overcharged",
+            "description": "When this card is played, it’s owner’s energy is replenished to it’s maximum.",
+            "category": "Cost-Based"
         },
         {
             "internalName": "Armor Conduit",
@@ -255,22 +255,16 @@
             "category": "Cost-Based"
         },
         {
-            "internalName": "Grand Mox",
-            "name": "Grand Mox",
-            "description": "While this card is on the field, it provides 1 Ruby Gem, 1 Sapphire Gem, and 1 Emerald Gem.",
-            "category": "Cost-Based"
-        },
-        {
             "internalName": "Monochrome When Powered",
             "name": "Monochrome When Powered",
             "description": "While this card is part of a circuit, it provides 2 gems of any color.",
             "category": "Conduit"
         },
         {
-            "internalName": "August Aura",
-            "name": "August Aura",
-            "description": "While this card is on the board all other cards on your side of the field gain 2 power. When this card perishes, it’s owner takes 1337 damage directly.",
-            "category": "Strange Oddities"
+            "internalName": "Grand Mox",
+            "name": "Grand Mox",
+            "description": "While this card is on the field, it provides 1 Ruby Gem, 1 Sapphire Gem, and 1 Emerald Gem.",
+            "category": "Cost-Based"
         },
         {
             "internalName": "Bone Digger When Powered",
@@ -279,22 +273,28 @@
             "category": "Cell"
         },
         {
+            "internalName": "August Aura",
+            "name": "August Aura",
+            "description": "While this card is on the board all other cards on your side of the field gain 2 power. When this card perishes, it’s owner takes 1337 damage directly.",
+            "category": "Strange Oddities"
+        },
+        {
             "internalName": "Null Conduit",
             "name": "Null Conduit",
             "description": "This card may complete a circuit, but provides no effect.",
             "category": "Conduit"
         },
         {
-            "internalName": "Gift When Powered",
-            "name": "Gift When Powered",
-            "description": "If this card perishes while within a circuit, it’s owner may draw 2 cards from their deck, and their opponent may draw 1.",
-            "category": "Cell"
-        },
-        {
             "internalName": "Search Engine",
             "name": "Search Engine",
             "description": "When this card is played, search a card from your deck that costs energy and add it to your hand.",
             "category": "Cost-Based"
+        },
+        {
+            "internalName": "Gift When Powered",
+            "name": "Gift When Powered",
+            "description": "If this card perishes while within a circuit, it’s owner may draw 2 cards from their deck, and their opponent may draw 1.",
+            "category": "Cell"
         },
         {
             "internalName": "Healing Conduit",
@@ -309,15 +309,15 @@
             "category": "Cell"
         },
         {
-            "internalName": "Master When Powered (Gornaj)",
-            "name": "Master When Powered",
-            "description": "While this card is part of a circuit, it provides 1 Emerald and Ruby gem.",
-            "category": "Conduit"
-        },
-        {
             "internalName": "Gems When Powered (Red)",
             "name": "Gems When Powered",
             "description": "While this card is part of a circuit, it provides 1 Garnet Gem.",
+            "category": "Conduit"
+        },
+        {
+            "internalName": "Master When Powered (Gornaj)",
+            "name": "Master When Powered",
+            "description": "While this card is part of a circuit, it provides 1 Emerald and Ruby gem.",
             "category": "Conduit"
         },
         {
@@ -339,27 +339,27 @@
             "category": "Cell"
         },
         {
-            "internalName": "Bugzapper When Powered",
-            "name": "Bugzapper When Powered",
-            "description": "While this card is part of a circuit, all side-deck cards will attempt to move in front of this card during your end step. If a side-deck card is in front of this card, they are dealt 10 damage.",
-            "category": "Conduit"
-        },
-        {
             "internalName": "Gems When Powered (Green)",
             "name": "Gems When Powered",
             "description": "While this card is part of a circuit,it provides 1 Emerald Gem.",
             "category": "Conduit"
         },
         {
-            "internalName": "Master When Powered (Breude)",
-            "name": "Master When Powered",
-            "description": "While this card is part of a circuit, it provides 1 Sapphire and Garnet gem.",
+            "internalName": "Bugzapper When Powered",
+            "name": "Bugzapper When Powered",
+            "description": "While this card is part of a circuit, all side-deck cards will attempt to move in front of this card during your end step. If a side-deck card is in front of this card, they are dealt 10 damage.",
             "category": "Conduit"
         },
         {
             "internalName": "Attack Conduit",
             "name": "Attack Conduit",
             "description": "While this card is part of a circuit, all cards inside the circuit gain 1 power.",
+            "category": "Conduit"
+        },
+        {
+            "internalName": "Master When Powered (Breude)",
+            "name": "Master When Powered",
+            "description": "While this card is part of a circuit, it provides 1 Sapphire and Garnet gem.",
             "category": "Conduit"
         },
         {
@@ -373,6 +373,12 @@
             "name": "Blood Storage",
             "description": "During your play step, you can sacrifice one of your cards to increase this card’s health by the amount of blood that card is worth. If this card is sacrificed, it will lose health equal to the blood needed for the sacrifice ",
             "category": "Activated Sigils"
+        },
+        {
+            "internalName": "Master When Powered (Bleene)",
+            "name": "Master When Powered",
+            "description": "While this card is part of a circuit, it provides 1 Sapphire and Emerald gem.",
+            "category": "Conduit"
         },
         {
             "internalName": "Spiritual Persistance",
@@ -393,22 +399,16 @@
             "category": "Conduit"
         },
         {
-            "internalName": "Master When Powered (Bleene)",
-            "name": "Master When Powered",
-            "description": "While this card is part of a circuit, it provides 1 Sapphire and Emerald gem.",
-            "category": "Conduit"
+            "internalName": "Mox Magnet",
+            "name": "Mox Magnet",
+            "description": "When this card is played, any “Mox” cards on either side of the field move towards it, if able.",
+            "category": "Gem Based"
         },
         {
             "internalName": "Mox Miner",
             "name": "Mox Miner",
             "description": "During your play step, you may search any 1 “Mox” card from your side deck and replace any “Mox” card on your side of the board, shuffling the replaced card into your side deck.",
             "category": "Activated Sigils"
-        },
-        {
-            "internalName": "Mox Magnet",
-            "name": "Mox Magnet",
-            "description": "When this card is played, any “Mox” cards on either side of the field move towards it, if able.",
-            "category": "Gem Based"
         },
         {
             "internalName": "Telekenisis",
@@ -441,16 +441,16 @@
             "category": "Strange Oddities"
         },
         {
-            "internalName": "Piercing (New)",
-            "name": "Piercing",
-            "description": "When this card damages an opposing card, half of the damage dealt, rounded down, is dealt directly to your opponent as well.",
-            "category": "Attack Modification"
-        },
-        {
             "internalName": "Revelation",
             "name": "Revelation",
             "description": "When this card is played, you may search your deck for one “Altar” card.",
             "category": "Gem Based"
+        },
+        {
+            "internalName": "Piercing (New)",
+            "name": "Piercing",
+            "description": "When this card damages an opposing card, half of the damage dealt, rounded down, is dealt directly to your opponent as well.",
+            "category": "Attack Modification"
         },
         {
             "internalName": "Divination",
@@ -531,16 +531,16 @@
             "category": "Attack Modification"
         },
         {
-            "internalName": "Desiring",
-            "name": "Desiring",
-            "description": "During your play step, you may destroy this card to clear the board. All cleared cards, aside from this one, are returned to their respective decks. This effect cannot be used the turn this card was played in.",
-            "category": "Activated Sigils"
-        },
-        {
             "internalName": "Avarice",
             "name": "Avarice",
             "description": "During your play step, you may discard one card of your choice from your hand in order to search 1 card from your discard pile to your hand once per turn.",
             "category": "Draw Power"
+        },
+        {
+            "internalName": "Desiring",
+            "name": "Desiring",
+            "description": "During your play step, you may destroy this card to clear the board. All cleared cards, aside from this one, are returned to their respective decks. This effect cannot be used the turn this card was played in.",
+            "category": "Activated Sigils"
         },
         {
             "internalName": "Overwhelmingly Tacky",
@@ -579,16 +579,16 @@
             "category": "Gem Based"
         },
         {
-            "internalName": "Gift Taker",
-            "name": "Gift Taker",
-            "description": "When this card is played, your opponent discards a card of their choice.",
-            "category": "Draw Power"
-        },
-        {
             "internalName": "Blood Sucker",
             "name": "Blood Sucker",
             "description": "When this card damages the health of an opposing card, this card restores 1 health, up to this card’s maximum.",
             "category": "Strange Oddities"
+        },
+        {
+            "internalName": "Gift Taker",
+            "name": "Gift Taker",
+            "description": "When this card is played, your opponent discards a card of their choice.",
+            "category": "Draw Power"
         },
         {
             "internalName": "Mox Complex",
@@ -621,10 +621,10 @@
             "category": "Strange Oddities"
         },
         {
-            "internalName": "Inspiring Protector",
-            "name": "Inspiring Protector",
-            "description": "The cards left and right of this card gain 1 power and any attacks targeting them are negated.",
-            "category": "Strange Oddities"
+            "internalName": "Never The End",
+            "name": "Never The End",
+            "description": "When this card is played. flip and shuffle your discard pile. While this card is on the board, you may draw from your discard pile as if it were a normal deck, shuffling after every draw. Discard cards go on the bottom of the pile.",
+            "category": "Draw Power"
         },
         {
             "internalName": "Gem Summoner",
@@ -633,10 +633,10 @@
             "category": "Gem Based"
         },
         {
-            "internalName": "Never The End",
-            "name": "Never The End",
-            "description": "When this card is played. flip and shuffle your discard pile. While this card is on the board, you may draw from your discard pile as if it were a normal deck, shuffling after every draw. Discard cards go on the bottom of the pile.",
-            "category": "Draw Power"
+            "internalName": "Inspiring Protector",
+            "name": "Inspiring Protector",
+            "description": "The cards left and right of this card gain 1 power and any attacks targeting them are negated.",
+            "category": "Strange Oddities"
         },
         {
             "internalName": "Gate",
@@ -687,16 +687,16 @@
             "category": "Attack Modification"
         },
         {
-            "internalName": "True Scholar",
-            "name": "True Scholar",
-            "description": "During your play step, if you have a sapphire gem on the field, you may discard a card of your choice from your hand or your side of the field to draw a card from either deck.",
-            "category": "Activated Sigils"
-        },
-        {
             "internalName": "Divert Fate",
             "name": "Divert Fate",
             "description": "When this card is played, draw 5 cards from either deck and set them aside. You may take any card from the pile instead of drawing.",
             "category": "Draw Power"
+        },
+        {
+            "internalName": "True Scholar",
+            "name": "True Scholar",
+            "description": "During your play step, if you have a sapphire gem on the field, you may discard a card of your choice from your hand or your side of the field to draw a card from either deck.",
+            "category": "Activated Sigils"
         },
         {
             "internalName": "Gorgeous",
@@ -729,15 +729,15 @@
             "category": "Strange Oddities"
         },
         {
-            "internalName": "Brewery",
-            "name": "Brewery",
-            "description": "Once per turn, during your play step you may pay 3 bones to search 1 card from your side deck.",
-            "category": "Activated Sigils"
-        },
-        {
             "internalName": "Mark For Death",
             "name": "Mark For Death",
             "description": "Once per turn, you may pay 3 bones to deal 3 damage to a card of your choice.",
+            "category": "Activated Sigils"
+        },
+        {
+            "internalName": "Brewery",
+            "name": "Brewery",
+            "description": "Once per turn, during your play step you may pay 3 bones to search 1 card from your side deck.",
             "category": "Activated Sigils"
         },
         {
@@ -765,16 +765,16 @@
             "category": "Activated Sigils"
         },
         {
-            "internalName": "Gembound",
-            "name": "Gembound",
-            "description": "This card gains stats depending on what gems are in play when summoned. Ruby Gems will increase power by 1. Emerald Gems will increase health by 2, excluding the 2 utilized to play this card. Sapphire Gems will decrease this cards cost by 1 gem per 2 Sapphire Gems in play.",
-            "category": "Gem Based"
-        },
-        {
             "internalName": "Null Enchantment",
             "name": "Null Enchantment",
             "description": "This card may complete a spell field, but provides no effect.",
             "category": "Strange Oddities"
+        },
+        {
+            "internalName": "Gembound",
+            "name": "Gembound",
+            "description": "This card gains stats depending on what gems are in play when summoned. Ruby Gems will increase power by 1. Emerald Gems will increase health by 2, excluding the 2 utilized to play this card. Sapphire Gems will decrease this cards cost by 1 gem per 2 Sapphire Gems in play.",
+            "category": "Gem Based"
         },
         {
             "internalName": "Mox Eater",
@@ -783,16 +783,16 @@
             "category": "Gem Based"
         },
         {
-            "internalName": "Scry",
-            "name": "Scry",
-            "description": "When this card is played, look at the top 3 cards of your main deck then rearrange them, then draw a card from your main deck.",
-            "category": "Draw Power"
-        },
-        {
             "internalName": "Channel The Lost",
             "name": "Channel The Lost",
             "description": "Once per turn, you may pay 6 bones, then choose a card. that card also provides 1 Amethyst Gem in addition to its sigils for its owner until it perishes.",
             "category": "Activated Sigils"
+        },
+        {
+            "internalName": "Scry",
+            "name": "Scry",
+            "description": "When this card is played, look at the top 3 cards of your main deck then rearrange them, then draw a card from your main deck.",
+            "category": "Draw Power"
         },
         {
             "internalName": "Unforgivable",
@@ -813,16 +813,16 @@
             "category": "Cost-Based"
         },
         {
-            "internalName": "Power Siphon",
-            "name": "Power Siphon",
-            "description": "Once per turn during your play step, you may return a card from your side of the board to your deck to gain 2 max energy.",
-            "category": "Activated Sigils"
-        },
-        {
             "internalName": "Mox Dropper",
             "name": "Mox Dropper",
             "description": "During your end step, this card shifts to an adjacent empty lane. Search 1 “Mox” card from your side deck and play it in this card’s previous lane.",
             "category": "Movement"
+        },
+        {
+            "internalName": "Power Siphon",
+            "name": "Power Siphon",
+            "description": "Once per turn during your play step, you may return a card from your side of the board to your deck to gain 2 max energy.",
+            "category": "Activated Sigils"
         },
         {
             "internalName": "Pillar Animator",
@@ -843,16 +843,16 @@
             "category": "Activated Sigils"
         },
         {
-            "internalName": "Drowsy",
-            "name": "Drowsy",
-            "description": "When this card is played, the card opposing this card is unable to attack next turn.",
-            "category": "Attack Modification"
-        },
-        {
             "internalName": "Gem Dependant",
             "name": "Gem Dependent",
             "description": "If there are no gems on your side of the field, this card perishes.",
             "category": "Gem Based"
+        },
+        {
+            "internalName": "Drowsy",
+            "name": "Drowsy",
+            "description": "When this card is played, the card opposing this card is unable to attack next turn.",
+            "category": "Attack Modification"
         },
         {
             "internalName": "Haunter",
@@ -885,16 +885,16 @@
             "category": "Attack Modification"
         },
         {
-            "internalName": "Repentless",
-            "name": "Repentless",
-            "description": "When this card strikes an opposing space, the opposing cards sigils are ignored.",
-            "category": "Attack Modification"
-        },
-        {
             "internalName": "Comforting Aura",
             "name": "Comforting Aura",
             "description": "During your end step, the cards left and right of this card gain 1 health, up to 1 over their normal maximum.",
             "category": "Strange Oddities"
+        },
+        {
+            "internalName": "Repentless",
+            "name": "Repentless",
+            "description": "When this card strikes an opposing space, the opposing cards sigils are ignored.",
+            "category": "Attack Modification"
         },
         {
             "internalName": "Betrayal",
@@ -933,16 +933,16 @@
             "category": "Cost-Based"
         },
         {
-            "internalName": "Gem Lock",
-            "name": "Gem Lock",
-            "description": "At the end of your turn all “Mox” cards on the opponent’s side of the field are destroyed.",
-            "category": "Gem Based"
-        },
-        {
             "internalName": "Coagulating Enchantment",
             "name": "Coagulating Enchantment",
             "description": "While this card is part of a spell field, all cards inside the spell field give 2 blood.",
             "category": "Strange Oddities"
+        },
+        {
+            "internalName": "Gem Lock",
+            "name": "Gem Lock",
+            "description": "At the end of your turn all “Mox” cards on the opponent’s side of the field are destroyed.",
+            "category": "Gem Based"
         },
         {
             "internalName": "Orange Gem",
@@ -957,16 +957,16 @@
             "category": "Cost-Based"
         },
         {
-            "internalName": "Purist",
-            "name": "Purist",
-            "description": "While this card is on the field, the opposing card’s sigils are nullified.",
-            "category": "Blocking"
-        },
-        {
             "internalName": "Omni Strike",
             "name": "Omni Strike",
             "description": "This card strikes all card on the opponents field when attacking, if there are no cards on the opponents side of the field it attacks directly once.",
             "category": "Attack Modification"
+        },
+        {
+            "internalName": "Purist",
+            "name": "Purist",
+            "description": "While this card is on the field, the opposing card’s sigils are nullified.",
+            "category": "Blocking"
         },
         {
             "internalName": "Trickster",
@@ -981,28 +981,28 @@
             "category": "Attack Modification"
         },
         {
-            "internalName": "Blue Gem",
-            "name": "Blue Gem",
-            "description": "While this card is on the field, it provides 1 Sapphire Gem.",
-            "category": "Cost-Based"
-        },
-        {
             "internalName": "Spider Queen",
             "name": "Spider Queen",
             "description": "When this card is damaged, search your deck for a “Spider” card and add it to your hand.",
             "category": "Draw Power"
         },
         {
-            "internalName": "Universal Constant",
-            "name": "Universal Constant",
-            "description": "When this card is played, it provides one Topaz Offering this cards sigil persists if it perishes.",
-            "category": "Gem Based"
+            "internalName": "Blue Gem",
+            "name": "Blue Gem",
+            "description": "While this card is on the field, it provides 1 Sapphire Gem.",
+            "category": "Cost-Based"
         },
         {
             "internalName": "Purple Gem",
             "name": "Purple Gem",
             "description": "While this card is on the field, it provides 1 Amethyst Gem.",
             "category": "Cost-Based"
+        },
+        {
+            "internalName": "Universal Constant",
+            "name": "Universal Constant",
+            "description": "When this card is played, it provides one Topaz Offering this cards sigil persists if it perishes.",
+            "category": "Gem Based"
         },
         {
             "internalName": "Wrathful",
@@ -1203,16 +1203,16 @@
             "category": "Blocking"
         },
         {
-            "internalName": "Aggressive",
-            "name": "Aggressive",
-            "description": "When this card is played, it immediately strikes the opposing space for a single point of damage.",
-            "category": "Attack Modification"
-        },
-        {
             "internalName": "Ice Cold",
             "name": "Ice Cold",
             "description": "If a card is played in front of this one, that card will be immobilized until it is attacked.",
             "category": "Blocking"
+        },
+        {
+            "internalName": "Aggressive",
+            "name": "Aggressive",
+            "description": "When this card is played, it immediately strikes the opposing space for a single point of damage.",
+            "category": "Attack Modification"
         },
         {
             "internalName": "Bone King",
@@ -1227,16 +1227,16 @@
             "category": "Cost-Based"
         },
         {
-            "internalName": "Trinket Bearer",
-            "name": "Trinket Bearer",
-            "description": "When this card is played, draw 1 card from your deck or side deck.",
-            "category": "Draw Power"
-        },
-        {
             "internalName": "Sharp Quills",
             "name": "Sharp Quills",
             "description": "When a card attacks this card, that card is dealt 1 damage.",
             "category": "Blocking"
+        },
+        {
+            "internalName": "Trinket Bearer",
+            "name": "Trinket Bearer",
+            "description": "When this card is played, draw 1 card from your deck or side deck.",
+            "category": "Draw Power"
         },
         {
             "internalName": "Loaded",
@@ -1245,16 +1245,16 @@
             "category": "Draw Power"
         },
         {
-            "internalName": "Gem Powered",
-            "name": "Gem Powered",
-            "description": "This card’s power is equal to the number of gems provided on your side of the field, to a maximum of 5.",
-            "category": "Gem Based"
-        },
-        {
             "internalName": "Ink Defense",
             "name": "Ink Defense",
             "description": "The first time this card would be attacked, the opposing card’s power is reduced to 0, and this card moves to an adjacent empty space.",
             "category": "Blocking"
+        },
+        {
+            "internalName": "Gem Powered",
+            "name": "Gem Powered",
+            "description": "This card’s power is equal to the number of gems provided on your side of the field, to a maximum of 5.",
+            "category": "Gem Based"
         },
         {
             "internalName": "Hefty",
@@ -1269,27 +1269,27 @@
             "category": "Attack Modification"
         },
         {
-            "internalName": "Morsel",
-            "name": "Morsel",
-            "description": "When this card is sacrificed to play another card, that card adds this card’s stats to its own.",
-            "category": "Cost-Based"
-        },
-        {
             "internalName": "Insulting Sacrifice",
             "name": "Insulting Sacrifice",
             "description": "This card only provides half a blood point when sacrificed.",
             "category": "Negative"
         },
         {
-            "internalName": "Bifurcated Strike",
-            "name": "Bifurcated Strike",
-            "description": "This card attacks only the lanes left and right of the opposing space when it attacks.",
-            "category": "Attack Modification"
+            "internalName": "Morsel",
+            "name": "Morsel",
+            "description": "When this card is sacrificed to play another card, that card adds this card’s stats to its own.",
+            "category": "Cost-Based"
         },
         {
             "internalName": "Trifurcated Strike",
             "name": "Trifurcated Strike",
             "description": "This card attacks the lanes left and right of, as well as, the opposing space when it attacks.",
+            "category": "Attack Modification"
+        },
+        {
+            "internalName": "Bifurcated Strike",
+            "name": "Bifurcated Strike",
+            "description": "This card attacks only the lanes left and right of the opposing space when it attacks.",
             "category": "Attack Modification"
         },
         {
@@ -1305,27 +1305,21 @@
             "category": "Blocking"
         },
         {
-            "internalName": "Taunt",
-            "name": "Taunt",
-            "description": "Attacks targetting adjacent cards hit this one instead.",
-            "category": "Blocking"
-        },
-        {
             "internalName": "Green Gem",
             "name": "Green Gem",
             "description": "While this card is on the field it provides 1 Emerald Gem.",
             "category": "Cost-Based"
         },
         {
+            "internalName": "Taunt",
+            "name": "Taunt",
+            "description": "Attacks targetting adjacent cards hit this one instead.",
+            "category": "Blocking"
+        },
+        {
             "internalName": "Overclocked",
             "name": "Overclocked",
             "description": "When this card kills another card, it provides an energy cell to its owner.",
-            "category": "Attack Modification"
-        },
-        {
-            "internalName": "Strong Hand",
-            "name": "Strong Hand",
-            "description": "This cards’ power is equal to the number of cards in the owners’ hand, to a maximum of 5 power.",
             "category": "Attack Modification"
         },
         {
@@ -1335,10 +1329,10 @@
             "category": "Blocking"
         },
         {
-            "internalName": "Lurker",
-            "name": "Lurker",
-            "description": "If this card attacked last turn, it does not attack this turn.",
-            "category": "Negative"
+            "internalName": "Strong Hand",
+            "name": "Strong Hand",
+            "description": "This cards’ power is equal to the number of cards in the owners’ hand, to a maximum of 5 power.",
+            "category": "Attack Modification"
         },
         {
             "internalName": "Aquanaut",
@@ -1347,16 +1341,22 @@
             "category": "Attack Modification"
         },
         {
-            "internalName": "Fecundity",
-            "name": "Fecundity",
-            "description": "When this card is played, search 1 copy of it from your deck to your hand.",
-            "category": "Draw Power"
+            "internalName": "Lurker",
+            "name": "Lurker",
+            "description": "If this card attacked last turn, it does not attack this turn.",
+            "category": "Negative"
         },
         {
             "internalName": "Tentacleful",
             "name": "Tentacleful",
             "description": "Attacks targeting this card instead hit the owner of this card directly. During your next draw step, it is shuffled back into your deck and replaced by any other “Tentacle” card, that card will act as if it has this sigil.",
             "category": "Strange Oddities"
+        },
+        {
+            "internalName": "Fecundity",
+            "name": "Fecundity",
+            "description": "When this card is played, search 1 copy of it from your deck to your hand.",
+            "category": "Draw Power"
         },
         {
             "internalName": "Battery Powered",
@@ -1395,16 +1395,16 @@
             "category": "Strange Oddities"
         },
         {
-            "internalName": "Fleeting",
-            "name": "Fleeting",
-            "description": "During the second end step after this card had been played, it will not perish.",
-            "category": "Negative"
-        },
-        {
             "internalName": "Many Lives",
             "name": "Many Lives",
             "description": "When this card is sacrificed, it does not perish.",
             "category": "Cost-Based"
+        },
+        {
+            "internalName": "Fleeting",
+            "name": "Fleeting",
+            "description": "During the second end step after this card had been played, it will not perish.",
+            "category": "Negative"
         },
         {
             "internalName": "Mighty Leap",
