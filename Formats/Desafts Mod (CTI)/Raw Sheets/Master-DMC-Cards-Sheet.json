@@ -3,28 +3,6 @@
     "type": "Card",
     "items": [
         {
-            "internalName": "Zombie",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Zombie",
-            "temple": "Undead",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "3 Bones",
-            "power": "1",
-            "health": "2",
-            "flavor": "Naught but a corpse, left to rot.",
-            "token": "",
-            "sigils": [
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Zombie-e9c2c0e1de114ee8b1c74feb6df4f99a?pvs=23",
-            "tags": [
-                "Undead",
-                "Common"
-            ]
-        },
-        {
             "internalName": "Wechuge",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Wechuge",
@@ -50,28 +28,25 @@
             ]
         },
         {
-            "internalName": "Unlucky Corpse",
+            "internalName": "Zombie",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Unlucky Corpse",
+            "displayName": "Zombie",
             "temple": "Undead",
-            "rarity": "Talking",
+            "rarity": "Common",
             "tribes": [
-                "Fleshy"
             ],
-            "cost": "4 Bones",
-            "power": "2",
+            "cost": "3 Bones",
+            "power": "1",
             "health": "2",
-            "flavor": "Wow, great draw!",
+            "flavor": "Naught but a corpse, left to rot.",
             "token": "",
             "sigils": [
-                "Gift Bearer"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Unlucky-Corpse-0212eb19e0cd40cd82f47d4a8993e885?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Zombie-e9c2c0e1de114ee8b1c74feb6df4f99a?pvs=23",
             "tags": [
                 "Undead",
-                "Common",
-                "Fleshy"
+                "Common"
             ]
         },
         {
@@ -98,48 +73,24 @@
             ]
         },
         {
-            "internalName": "Tombstone",
+            "internalName": "Unlucky Corpse",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Tombstone",
+            "displayName": "Unlucky Corpse",
             "temple": "Undead",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "5 Bones",
-            "power": "0",
-            "health": "4",
-            "flavor": "Prevents what it marks, ironically.",
-            "token": "",
-            "sigils": [
-                "Burrower",
-                "Mighty Leap"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Tombstone-355bd5fa5ddb46929fc1478d05e36cfa?pvs=23",
-            "tags": [
-                "Undead",
-                "Common"
-            ]
-        },
-        {
-            "internalName": "The Walkers",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "The Walkers",
-            "temple": "Undead",
-            "rarity": "Common",
+            "rarity": "Talking",
             "tribes": [
                 "Fleshy"
             ],
             "cost": "4 Bones",
-            "power": "1",
+            "power": "2",
             "health": "2",
-            "flavor": "They lived together, they died together.",
+            "flavor": "Wow, great draw!",
             "token": "",
             "sigils": [
-                "Bone King"
+                "Gift Bearer"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/The-Walkers-f779891e7086450cba280ce0715feb4a?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Unlucky-Corpse-0212eb19e0cd40cd82f47d4a8993e885?pvs=23",
             "tags": [
                 "Undead",
                 "Common",
@@ -172,6 +123,30 @@
             ]
         },
         {
+            "internalName": "Tombstone",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Tombstone",
+            "temple": "Undead",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "5 Bones",
+            "power": "0",
+            "health": "4",
+            "flavor": "Prevents what it marks, ironically.",
+            "token": "",
+            "sigils": [
+                "Burrower",
+                "Mighty Leap"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Tombstone-355bd5fa5ddb46929fc1478d05e36cfa?pvs=23",
+            "tags": [
+                "Undead",
+                "Common"
+            ]
+        },
+        {
             "internalName": "The Smoke",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "The Smoke",
@@ -194,6 +169,31 @@
                 "Undead",
                 "Common",
                 "Spectral"
+            ]
+        },
+        {
+            "internalName": "The Walkers",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "The Walkers",
+            "temple": "Undead",
+            "rarity": "Common",
+            "tribes": [
+                "Fleshy"
+            ],
+            "cost": "4 Bones",
+            "power": "1",
+            "health": "2",
+            "flavor": "They lived together, they died together.",
+            "token": "",
+            "sigils": [
+                "Bone King"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/The-Walkers-f779891e7086450cba280ce0715feb4a?pvs=23",
+            "tags": [
+                "Undead",
+                "Common",
+                "Fleshy"
             ]
         },
         {
@@ -245,31 +245,6 @@
             ]
         },
         {
-            "internalName": "Spineripper",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Spineripper",
-            "temple": "Undead",
-            "rarity": "Rare",
-            "tribes": [
-                "Skeletal"
-            ],
-            "cost": "8 Bones",
-            "power": "6",
-            "health": "6",
-            "flavor": "1000 years of fury, let out all at once.",
-            "token": "",
-            "sigils": [
-                "Brittle"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Spineripper-97cfd45618494886a54073c1727d311d?pvs=23",
-            "tags": [
-                "Undead",
-                "Common",
-                "Skeletal"
-            ]
-        },
-        {
             "internalName": "Spirit Orb",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Spirit Orb",
@@ -295,6 +270,31 @@
                 "Common",
                 "Gem",
                 "Spectral"
+            ]
+        },
+        {
+            "internalName": "Spineripper",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Spineripper",
+            "temple": "Undead",
+            "rarity": "Rare",
+            "tribes": [
+                "Skeletal"
+            ],
+            "cost": "8 Bones",
+            "power": "6",
+            "health": "6",
+            "flavor": "1000 years of fury, let out all at once.",
+            "token": "",
+            "sigils": [
+                "Brittle"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Spineripper-97cfd45618494886a54073c1727d311d?pvs=23",
+            "tags": [
+                "Undead",
+                "Common",
+                "Skeletal"
             ]
         },
         {
@@ -676,6 +676,30 @@
             ]
         },
         {
+            "internalName": "Mummy Lord",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Mummy Lord",
+            "temple": "Undead",
+            "rarity": "Common",
+            "tribes": [
+                "Fleshy"
+            ],
+            "cost": "8 Bones",
+            "power": "3",
+            "health": "3",
+            "flavor": "A monster in life, a monster in death.",
+            "token": "",
+            "sigils": [
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Mummy-Lord-0c55920288a44e748a561e2db4e89e3a?pvs=23",
+            "tags": [
+                "Undead",
+                "Common",
+                "Fleshy"
+            ]
+        },
+        {
             "internalName": "Mound Of Flesh",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Mound Of Flesh",
@@ -695,30 +719,6 @@
             ],
             "artist": "",
             "wiki-page": "https://inscryption-pvp-wiki.notion.site/Mound-Of-Flesh-dca40df927d14a86b0aff69bd5c1ca90?pvs=23",
-            "tags": [
-                "Undead",
-                "Common",
-                "Fleshy"
-            ]
-        },
-        {
-            "internalName": "Mummy Lord",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Mummy Lord",
-            "temple": "Undead",
-            "rarity": "Common",
-            "tribes": [
-                "Fleshy"
-            ],
-            "cost": "8 Bones",
-            "power": "3",
-            "health": "3",
-            "flavor": "A monster in life, a monster in death.",
-            "token": "",
-            "sigils": [
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Mummy-Lord-0c55920288a44e748a561e2db4e89e3a?pvs=23",
             "tags": [
                 "Undead",
                 "Common",
@@ -849,31 +849,6 @@
             ]
         },
         {
-            "internalName": "Jikininki",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Jikininki",
-            "temple": "Undead",
-            "rarity": "Common",
-            "tribes": [
-                "Spectral"
-            ],
-            "cost": "4 Energy",
-            "power": "0",
-            "health": "2",
-            "flavor": "He’ll leave the bones for you to take.",
-            "token": "",
-            "sigils": [
-                "Scavenger"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Jikininki-1b926dc637274dfca40507226aa74de6?pvs=23",
-            "tags": [
-                "Undead",
-                "Common",
-                "Spectral"
-            ]
-        },
-        {
             "internalName": "Hemoflayer",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Hemoflayer",
@@ -898,6 +873,31 @@
                 "Common",
                 "Fleshy",
                 "Ceremorph"
+            ]
+        },
+        {
+            "internalName": "Jikininki",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Jikininki",
+            "temple": "Undead",
+            "rarity": "Common",
+            "tribes": [
+                "Spectral"
+            ],
+            "cost": "4 Energy",
+            "power": "0",
+            "health": "2",
+            "flavor": "He’ll leave the bones for you to take.",
+            "token": "",
+            "sigils": [
+                "Scavenger"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Jikininki-1b926dc637274dfca40507226aa74de6?pvs=23",
+            "tags": [
+                "Undead",
+                "Common",
+                "Spectral"
             ]
         },
         {
@@ -979,31 +979,6 @@
             ]
         },
         {
-            "internalName": "Gravedigger",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Gravedigger",
-            "temple": "Undead",
-            "rarity": "Common",
-            "tribes": [
-                "Fleshy"
-            ],
-            "cost": "1 Bone",
-            "power": "0",
-            "health": "3",
-            "flavor": "Willing to dig what needs to be dug.",
-            "token": "",
-            "sigils": [
-                "Bone Digger"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Grave-Digger-dd0c7b3bbdec49828f8d2315f5468425?pvs=23",
-            "tags": [
-                "Undead",
-                "Common",
-                "Fleshy"
-            ]
-        },
-        {
             "internalName": "Grave Diglin",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Grave Diglin",
@@ -1027,28 +1002,28 @@
             ]
         },
         {
-            "internalName": "Ghoul",
+            "internalName": "Gravedigger",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Ghoul",
+            "displayName": "Gravedigger",
             "temple": "Undead",
             "rarity": "Common",
             "tribes": [
                 "Fleshy"
             ],
-            "cost": "2 Blood",
-            "power": "2",
-            "health": "2",
-            "flavor": "A scavenger of flesh and blood.",
+            "cost": "1 Bone",
+            "power": "0",
+            "health": "3",
+            "flavor": "Willing to dig what needs to be dug.",
             "token": "",
             "sigils": [
-                "Corpse Eater",
-                "Rotting"
+                "Bone Digger"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Ghoul-1d5aac0465144c69860237b0a86f12d9?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Grave-Digger-dd0c7b3bbdec49828f8d2315f5468425?pvs=23",
             "tags": [
                 "Undead",
-                "Common"
+                "Common",
+                "Fleshy"
             ]
         },
         {
@@ -1075,6 +1050,31 @@
                 "Undead",
                 "Common",
                 "Possessed"
+            ]
+        },
+        {
+            "internalName": "Ghoul",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Ghoul",
+            "temple": "Undead",
+            "rarity": "Common",
+            "tribes": [
+                "Fleshy"
+            ],
+            "cost": "2 Blood",
+            "power": "2",
+            "health": "2",
+            "flavor": "A scavenger of flesh and blood.",
+            "token": "",
+            "sigils": [
+                "Corpse Eater",
+                "Rotting"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Ghoul-1d5aac0465144c69860237b0a86f12d9?pvs=23",
+            "tags": [
+                "Undead",
+                "Common"
             ]
         },
         {
@@ -1127,6 +1127,30 @@
             ]
         },
         {
+            "internalName": "Frank&Stein",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Frank&Stein",
+            "temple": "Undead",
+            "rarity": "Common",
+            "tribes": [
+                "Fleshy"
+            ],
+            "cost": "5 Bones",
+            "power": "2",
+            "health": "2",
+            "flavor": "Sewn together, friends forever.",
+            "token": "",
+            "sigils": [
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Frank-Stein-2c53aaae05dc42c0a313cb9e67cc1e7b?pvs=23",
+            "tags": [
+                "Undead",
+                "Common",
+                "Fleshy"
+            ]
+        },
+        {
             "internalName": "Ectoplasm",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Ectoplasm",
@@ -1150,27 +1174,27 @@
             ]
         },
         {
-            "internalName": "Frank&Stein",
+            "internalName": "Draugr",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Frank&Stein",
+            "displayName": "Draugr",
             "temple": "Undead",
             "rarity": "Common",
             "tribes": [
-                "Fleshy"
             ],
-            "cost": "5 Bones",
-            "power": "2",
-            "health": "2",
-            "flavor": "Sewn together, friends forever.",
+            "cost": "1 Bone",
+            "power": "0",
+            "health": "1",
+            "flavor": "Frozen in time, waiting for freedom.",
             "token": "",
             "sigils": [
+                "Frozen Away",
+                "Bloodless"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Frank-Stein-2c53aaae05dc42c0a313cb9e67cc1e7b?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Draugr-cf37c0b788aa4bcda74cc12bce337e27?pvs=23",
             "tags": [
                 "Undead",
-                "Common",
-                "Fleshy"
+                "Common"
             ]
         },
         {
@@ -1200,27 +1224,29 @@
             ]
         },
         {
-            "internalName": "Draugr",
+            "internalName": "Davy Jones",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Draugr",
+            "displayName": "Davy Jones",
             "temple": "Undead",
-            "rarity": "Common",
+            "rarity": "Rare",
             "tribes": [
+                "Spectral"
             ],
-            "cost": "1 Bone",
-            "power": "0",
-            "health": "1",
-            "flavor": "Frozen in time, waiting for freedom.",
+            "cost": "11 Bones",
+            "power": "3",
+            "health": "2",
+            "flavor": "To his locker with ye!",
             "token": "",
             "sigils": [
-                "Frozen Away",
-                "Bloodless"
+                "Scavenger",
+                "Looter"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Draugr-cf37c0b788aa4bcda74cc12bce337e27?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Davy-Jones-6220a4bcb770492c81b2e657da8270c2?pvs=23",
             "tags": [
                 "Undead",
-                "Common"
+                "Rare",
+                "Spectral"
             ]
         },
         {
@@ -1249,28 +1275,27 @@
             ]
         },
         {
-            "internalName": "Davy Jones",
+            "internalName": "Dalgyal",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Davy Jones",
+            "displayName": "Dalgyal",
             "temple": "Undead",
-            "rarity": "Rare",
+            "rarity": "Common",
             "tribes": [
                 "Spectral"
             ],
-            "cost": "11 Bones",
-            "power": "3",
+            "cost": "3 Energy",
+            "power": "1",
             "health": "2",
-            "flavor": "To his locker with ye!",
+            "flavor": "This egg cracks YOU.",
             "token": "",
             "sigils": [
-                "Scavenger",
-                "Looter"
+                "Sentry"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Davy-Jones-6220a4bcb770492c81b2e657da8270c2?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Dalgyal-319335e42f064ea88bd7982ffe6f7e65?pvs=23",
             "tags": [
                 "Undead",
-                "Rare",
+                "Common",
                 "Spectral"
             ]
         },
@@ -1301,51 +1326,28 @@
             ]
         },
         {
-            "internalName": "Dalgyal",
+            "internalName": "Clot",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Dalgyal",
+            "displayName": "Clot",
             "temple": "Undead",
             "rarity": "Common",
             "tribes": [
-                "Spectral"
+                "Fleshy"
             ],
-            "cost": "3 Energy",
+            "cost": "2 Blood",
             "power": "1",
-            "health": "2",
-            "flavor": "This egg cracks YOU.",
-            "token": "",
+            "health": "1",
+            "flavor": "An unfortunate pile of meat and thought.",
+            "token": "Meat Man",
             "sigils": [
-                "Sentry"
+                "Fledgling"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Dalgyal-319335e42f064ea88bd7982ffe6f7e65?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Clot-fec15f7f18a442d498bfc3ae34d73866?pvs=23",
             "tags": [
                 "Undead",
                 "Common",
-                "Spectral"
-            ]
-        },
-        {
-            "internalName": "Carrion Mouth",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Carrion Mouth",
-            "temple": "Undead",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "10 Bones",
-            "power": "2",
-            "health": "5",
-            "flavor": "Locked away, and for good reason.",
-            "token": "",
-            "sigils": [
-                "Bloodsucker"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Carrion-Mouth-d53d23216faa479d9926863b0a669c42?pvs=23",
-            "tags": [
-                "Undead",
-                "Common"
+                "Fleshy"
             ]
         },
         {
@@ -1374,28 +1376,26 @@
             ]
         },
         {
-            "internalName": "Clot",
+            "internalName": "Carrion Mouth",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Clot",
+            "displayName": "Carrion Mouth",
             "temple": "Undead",
             "rarity": "Common",
             "tribes": [
-                "Fleshy"
             ],
-            "cost": "2 Blood",
-            "power": "1",
-            "health": "1",
-            "flavor": "An unfortunate pile of meat and thought.",
-            "token": "Meat Man",
+            "cost": "10 Bones",
+            "power": "2",
+            "health": "5",
+            "flavor": "Locked away, and for good reason.",
+            "token": "",
             "sigils": [
-                "Fledgling"
+                "Bloodsucker"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Clot-fec15f7f18a442d498bfc3ae34d73866?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Carrion-Mouth-d53d23216faa479d9926863b0a669c42?pvs=23",
             "tags": [
                 "Undead",
-                "Common",
-                "Fleshy"
+                "Common"
             ]
         },
         {
@@ -1602,29 +1602,6 @@
             ]
         },
         {
-            "internalName": "Thick Droid",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Thick Droid",
-            "temple": "Technology",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "5 Energy",
-            "power": "1",
-            "health": "4",
-            "flavor": "It is just happy to be here, admittedly.",
-            "token": "",
-            "sigils": [
-                "Bastion"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Thick-Droid-43e614c745ce4aeab07009de7c58ac91?pvs=23",
-            "tags": [
-                "Technology",
-                "Common"
-            ]
-        },
-        {
             "internalName": "Topaz Vessel",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Topaz Vessel",
@@ -1650,6 +1627,29 @@
                 "Common",
                 "Gem",
                 "Conduit"
+            ]
+        },
+        {
+            "internalName": "Thick Droid",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Thick Droid",
+            "temple": "Technology",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "5 Energy",
+            "power": "1",
+            "health": "4",
+            "flavor": "It is just happy to be here, admittedly.",
+            "token": "",
+            "sigils": [
+                "Bastion"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Thick-Droid-43e614c745ce4aeab07009de7c58ac91?pvs=23",
+            "tags": [
+                "Technology",
+                "Common"
             ]
         },
         {
@@ -1950,34 +1950,6 @@
             ]
         },
         {
-            "internalName": "Ruby Vessel",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Ruby Vessel",
-            "temple": "Technology",
-            "rarity": "Side-Deck",
-            "tribes": [
-                "Gem",
-                "Conduit"
-            ],
-            "cost": "1 Energy",
-            "power": "0",
-            "health": "1",
-            "flavor": "Magick is a form of energy, after all.",
-            "token": "",
-            "sigils": [
-                "Gems When Powered (Orange)",
-                "Bloodless"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Ruby-Vessel-3a8fa123161b4e409ddf14c0eb1ca56e?pvs=23",
-            "tags": [
-                "Technology",
-                "Side-Deck",
-                "Gem",
-                "Conduit"
-            ]
-        },
-        {
             "internalName": "Sapphire Vessel",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Sapphire Vessel",
@@ -1998,6 +1970,34 @@
             ],
             "artist": "",
             "wiki-page": "https://inscryption-pvp-wiki.notion.site/Sapphire-Vessel-a9a1622654214946ab0c001cb26be466?pvs=23",
+            "tags": [
+                "Technology",
+                "Side-Deck",
+                "Gem",
+                "Conduit"
+            ]
+        },
+        {
+            "internalName": "Ruby Vessel",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Ruby Vessel",
+            "temple": "Technology",
+            "rarity": "Side-Deck",
+            "tribes": [
+                "Gem",
+                "Conduit"
+            ],
+            "cost": "1 Energy",
+            "power": "0",
+            "health": "1",
+            "flavor": "Magick is a form of energy, after all.",
+            "token": "",
+            "sigils": [
+                "Gems When Powered (Orange)",
+                "Bloodless"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Ruby-Vessel-3a8fa123161b4e409ddf14c0eb1ca56e?pvs=23",
             "tags": [
                 "Technology",
                 "Side-Deck",
@@ -2106,30 +2106,6 @@
             ]
         },
         {
-            "internalName": "Pon",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Pon",
-            "temple": "Technology",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "1 Shattered Sapphire Gem, 3 Energy",
-            "power": "1",
-            "health": "2",
-            "flavor": "Weak, but useful under the right control.",
-            "token": "",
-            "sigils": [
-                "Gems When Powered (Blue)",
-                "Burnout"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Pon-380819f29bd147ae89ec97971d96e7b2?pvs=23",
-            "tags": [
-                "Technology",
-                "Common"
-            ]
-        },
-        {
             "internalName": "Printer Cell",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Printer Cell",
@@ -2152,6 +2128,30 @@
                 "Technology",
                 "Common",
                 "Cell"
+            ]
+        },
+        {
+            "internalName": "Pon",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Pon",
+            "temple": "Technology",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "1 Shattered Sapphire Gem, 3 Energy",
+            "power": "1",
+            "health": "2",
+            "flavor": "Weak, but useful under the right control.",
+            "token": "",
+            "sigils": [
+                "Gems When Powered (Blue)",
+                "Burnout"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Pon-380819f29bd147ae89ec97971d96e7b2?pvs=23",
+            "tags": [
+                "Technology",
+                "Common"
             ]
         },
         {
@@ -2180,31 +2180,6 @@
             ]
         },
         {
-            "internalName": "Overclock Conduit",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Overclock Conduit",
-            "temple": "Technology",
-            "rarity": "Rare",
-            "tribes": [
-                "Conduit"
-            ],
-            "cost": "6 Energy, 2 Overcharge",
-            "power": "0",
-            "health": "2",
-            "flavor": "Infinite power, teensie tiny robot space.",
-            "token": "",
-            "sigils": [
-                "Overclock Conduit"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Overclock-Conduit-59555583f6534eb7963594274a44c288?pvs=23",
-            "tags": [
-                "Technology",
-                "Rare",
-                "Conduit"
-            ]
-        },
-        {
             "internalName": "Overcharger",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Overcharger",
@@ -2230,6 +2205,31 @@
                 "Common",
                 "Security",
                 "Utility"
+            ]
+        },
+        {
+            "internalName": "Overclock Conduit",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Overclock Conduit",
+            "temple": "Technology",
+            "rarity": "Rare",
+            "tribes": [
+                "Conduit"
+            ],
+            "cost": "6 Energy, 2 Overcharge",
+            "power": "0",
+            "health": "2",
+            "flavor": "Infinite power, teensie tiny robot space.",
+            "token": "",
+            "sigils": [
+                "Overclock Conduit"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Overclock-Conduit-59555583f6534eb7963594274a44c288?pvs=23",
+            "tags": [
+                "Technology",
+                "Rare",
+                "Conduit"
             ]
         },
         {
@@ -2564,30 +2564,6 @@
             ]
         },
         {
-            "internalName": "Inspector",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Inspector",
-            "temple": "Technology",
-            "rarity": "Talking",
-            "tribes": [
-            ],
-            "cost": "5 Energy",
-            "power": "0",
-            "health": "3",
-            "flavor": "I suppose your deck is adequate",
-            "token": "",
-            "sigils": [
-                "Null Conduit",
-                "Search Engine"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Inspector-61f116a0bdd34d9ba51fae596dcab5b1?pvs=23",
-            "tags": [
-                "Technology",
-                "Talking"
-            ]
-        },
-        {
             "internalName": "Insectodrone",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Insectodrone",
@@ -2610,6 +2586,30 @@
                 "Technology",
                 "Common",
                 "Utility"
+            ]
+        },
+        {
+            "internalName": "Inspector",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Inspector",
+            "temple": "Technology",
+            "rarity": "Talking",
+            "tribes": [
+            ],
+            "cost": "5 Energy",
+            "power": "0",
+            "health": "3",
+            "flavor": "I suppose your deck is adequate",
+            "token": "",
+            "sigils": [
+                "Null Conduit",
+                "Search Engine"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Inspector-61f116a0bdd34d9ba51fae596dcab5b1?pvs=23",
+            "tags": [
+                "Technology",
+                "Talking"
             ]
         },
         {
@@ -2663,6 +2663,31 @@
             ]
         },
         {
+            "internalName": "Gift Bot",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Gift Bot",
+            "temple": "Technology",
+            "rarity": "Common",
+            "tribes": [
+                "Utility"
+            ],
+            "cost": "2 Energy, 1 Overcharge",
+            "power": "0",
+            "health": "2",
+            "flavor": "What could it be hiding from you?",
+            "token": "",
+            "sigils": [
+                "Gift Bearer"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Gift-Bot-00e66b82dd2b46579e48fc0f99120375?pvs=23",
+            "tags": [
+                "Technology",
+                "Common",
+                "Utility"
+            ]
+        },
+        {
             "internalName": "Goranj’s Vessel",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Gornaj’s Vessel",
@@ -2687,31 +2712,6 @@
                 "Rare",
                 "Gem",
                 "Conduit"
-            ]
-        },
-        {
-            "internalName": "Gift Bot",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Gift Bot",
-            "temple": "Technology",
-            "rarity": "Common",
-            "tribes": [
-                "Utility"
-            ],
-            "cost": "2 Energy, 1 Overcharge",
-            "power": "0",
-            "health": "2",
-            "flavor": "What could it be hiding from you?",
-            "token": "",
-            "sigils": [
-                "Gift Bearer"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Gift-Bot-00e66b82dd2b46579e48fc0f99120375?pvs=23",
-            "tags": [
-                "Technology",
-                "Common",
-                "Utility"
             ]
         },
         {
@@ -2766,30 +2766,6 @@
             ]
         },
         {
-            "internalName": "Fishdroid",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Fishdroid",
-            "temple": "Technology",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "4 Energy",
-            "power": "1",
-            "health": "2",
-            "flavor": "Admittedly, it isn’t much to look at.",
-            "token": "",
-            "sigils": [
-                "Waterborne",
-                "Sprinter"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Fishdroid-3a11038709524d9b968f407f13f6a971?pvs=23",
-            "tags": [
-                "Technology",
-                "Common"
-            ]
-        },
-        {
             "internalName": "Factory Conduit",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Factory Conduit",
@@ -2815,23 +2791,24 @@
             ]
         },
         {
-            "internalName": "Explode Bot",
+            "internalName": "Fishdroid",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Explode Bot",
+            "displayName": "Fishdroid",
             "temple": "Technology",
             "rarity": "Common",
             "tribes": [
             ],
-            "cost": "3 Energy",
+            "cost": "4 Energy",
             "power": "1",
-            "health": "1",
-            "flavor": "Careful, a bump could set it off.",
+            "health": "2",
+            "flavor": "Admittedly, it isn’t much to look at.",
             "token": "",
             "sigils": [
-                "Detonator"
+                "Waterborne",
+                "Sprinter"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Explode-Bot-b1fe3de0cfbc4e00ac415a5361cae954?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Fishdroid-3a11038709524d9b968f407f13f6a971?pvs=23",
             "tags": [
                 "Technology",
                 "Common"
@@ -2865,6 +2842,54 @@
             ]
         },
         {
+            "internalName": "Explode Bot",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Explode Bot",
+            "temple": "Technology",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "3 Energy",
+            "power": "1",
+            "health": "1",
+            "flavor": "Careful, a bump could set it off.",
+            "token": "",
+            "sigils": [
+                "Detonator"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Explode-Bot-b1fe3de0cfbc4e00ac415a5361cae954?pvs=23",
+            "tags": [
+                "Technology",
+                "Common"
+            ]
+        },
+        {
+            "internalName": "Energy Conduit",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Energy Conduit",
+            "temple": "Technology",
+            "rarity": "Rare",
+            "tribes": [
+                "Conduit"
+            ],
+            "cost": "5 Energy",
+            "power": "0",
+            "health": "1",
+            "flavor": "Infinite power at your fingertips.",
+            "token": "",
+            "sigils": [
+                "Energy Conduit"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Energy-Conduit-9a586ef596da4d58b6db158fc13df014?pvs=23",
+            "tags": [
+                "Technology",
+                "Rare",
+                "Conduit"
+            ]
+        },
+        {
             "internalName": "Exeskelemagbot",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Exeskelemagbot",
@@ -2892,31 +2917,6 @@
                 "Scholar",
                 "Skeletal",
                 "Security"
-            ]
-        },
-        {
-            "internalName": "Energy Conduit",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Energy Conduit",
-            "temple": "Technology",
-            "rarity": "Rare",
-            "tribes": [
-                "Conduit"
-            ],
-            "cost": "5 Energy",
-            "power": "0",
-            "health": "1",
-            "flavor": "Infinite power at your fingertips.",
-            "token": "",
-            "sigils": [
-                "Energy Conduit"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Energy-Conduit-9a586ef596da4d58b6db158fc13df014?pvs=23",
-            "tags": [
-                "Technology",
-                "Rare",
-                "Conduit"
             ]
         },
         {
@@ -3202,6 +3202,31 @@
             ]
         },
         {
+            "internalName": "Blood Bank",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Blood Bank",
+            "temple": "Technology",
+            "rarity": "Common",
+            "tribes": [
+                "Utility"
+            ],
+            "cost": "4 Energy, 1 Overcharge",
+            "power": "0",
+            "health": "1",
+            "flavor": "Makes people generously “Donate” blood.",
+            "token": "",
+            "sigils": [
+                "Blood Storage"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Blood-Bank-4ede5ce2fbf6478db6942a79ee1b641b?pvs=23",
+            "tags": [
+                "Technology",
+                "Common",
+                "Utility"
+            ]
+        },
+        {
             "internalName": "Bolthound",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Bolthound",
@@ -3226,31 +3251,6 @@
                 "Common",
                 "Canine",
                 "Security"
-            ]
-        },
-        {
-            "internalName": "Blood Bank",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Blood Bank",
-            "temple": "Technology",
-            "rarity": "Common",
-            "tribes": [
-                "Utility"
-            ],
-            "cost": "4 Energy, 1 Overcharge",
-            "power": "0",
-            "health": "1",
-            "flavor": "Makes people generously “Donate” blood.",
-            "token": "",
-            "sigils": [
-                "Blood Storage"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Blood-Bank-4ede5ce2fbf6478db6942a79ee1b641b?pvs=23",
-            "tags": [
-                "Technology",
-                "Common",
-                "Utility"
             ]
         },
         {
@@ -3457,6 +3457,31 @@
             ]
         },
         {
+            "internalName": "Yellow Mage",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Yellow Mage",
+            "temple": "Magicks",
+            "rarity": "Common",
+            "tribes": [
+                "Scholar"
+            ],
+            "cost": "1 Topaz Gem",
+            "power": "0",
+            "health": "2",
+            "flavor": "Your mox is now their mox.",
+            "token": "",
+            "sigils": [
+                "Mox Magnet"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Yellow-Mage-358d4eb32c914b348e0afff39dccfd3e?pvs=23",
+            "tags": [
+                "Magick",
+                "Common",
+                "Scholar"
+            ]
+        },
+        {
             "internalName": "Yurpo’s Mox",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Yurpo’s Mox",
@@ -3480,31 +3505,6 @@
                 "Magick",
                 "Common",
                 "Gem"
-            ]
-        },
-        {
-            "internalName": "Yellow Mage",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Yellow Mage",
-            "temple": "Magicks",
-            "rarity": "Common",
-            "tribes": [
-                "Scholar"
-            ],
-            "cost": "1 Topaz Gem",
-            "power": "0",
-            "health": "2",
-            "flavor": "Your mox is now their mox.",
-            "token": "",
-            "sigils": [
-                "Mox Magnet"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Yellow-Mage-358d4eb32c914b348e0afff39dccfd3e?pvs=23",
-            "tags": [
-                "Magick",
-                "Common",
-                "Scholar"
             ]
         },
         {
@@ -3609,32 +3609,6 @@
             ]
         },
         {
-            "internalName": "Will The Wisp",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Will The Wisp",
-            "temple": "Magicks",
-            "rarity": "Talking",
-            "tribes": [
-                "Spectral"
-            ],
-            "cost": "2 Bones, 1 Amethyst Gem",
-            "power": "2",
-            "health": "1",
-            "flavor": "Heehoo! It’s Me!",
-            "token": "",
-            "sigils": [
-                "Bone King",
-                "Brittle"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Will-The-Wisp-7b4cee50a9504ad78830f2f21227fa85?pvs=23",
-            "tags": [
-                "Magick",
-                "Common",
-                "Spectral"
-            ]
-        },
-        {
             "internalName": "Tome Sage",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Tome Sage",
@@ -3705,6 +3679,32 @@
                 "Magick",
                 "Common",
                 "Scholar"
+            ]
+        },
+        {
+            "internalName": "Will The Wisp",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Will The Wisp",
+            "temple": "Magicks",
+            "rarity": "Talking",
+            "tribes": [
+                "Spectral"
+            ],
+            "cost": "2 Bones, 1 Amethyst Gem",
+            "power": "2",
+            "health": "1",
+            "flavor": "Heehoo! It’s Me!",
+            "token": "",
+            "sigils": [
+                "Bone King",
+                "Brittle"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Will-The-Wisp-7b4cee50a9504ad78830f2f21227fa85?pvs=23",
+            "tags": [
+                "Magick",
+                "Common",
+                "Spectral"
             ]
         },
         {
@@ -3803,6 +3803,30 @@
             ]
         },
         {
+            "internalName": "Spirit Spider",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Spirit Spider",
+            "temple": "Magicks",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "1 Prism Gem, 1 Amethyst Gem",
+            "power": "0",
+            "health": "2",
+            "flavor": "Never quite goes away.",
+            "token": "",
+            "sigils": [
+                "Haunter",
+                "Touch Of Death"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Spirit-Spider-49b1e9af144c48c9b9f24ece74c66968?pvs=23",
+            "tags": [
+                "Magick",
+                "Common"
+            ]
+        },
+        {
             "internalName": "Squidling",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Squidling",
@@ -3825,30 +3849,6 @@
                 "Magick",
                 "Common",
                 "Ceremorph"
-            ]
-        },
-        {
-            "internalName": "Spirit Spider",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Spirit Spider",
-            "temple": "Magicks",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "1 Prism Gem, 1 Amethyst Gem",
-            "power": "0",
-            "health": "2",
-            "flavor": "Never quite goes away.",
-            "token": "",
-            "sigils": [
-                "Haunter",
-                "Touch Of Death"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Spirit-Spider-49b1e9af144c48c9b9f24ece74c66968?pvs=23",
-            "tags": [
-                "Magick",
-                "Common"
             ]
         },
         {
@@ -4049,6 +4049,29 @@
             ]
         },
         {
+            "internalName": "Smithing Golem",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Smithing Golem",
+            "temple": "Magicks",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "2 Emerald Gems",
+            "power": "0",
+            "health": "2",
+            "flavor": "Hammering others into shape.",
+            "token": "",
+            "sigils": [
+                "Ironworks"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Smithing-Golem-fb3e75d30e574149845b10e67d643cb5?pvs=23",
+            "tags": [
+                "Magick",
+                "Common"
+            ]
+        },
+        {
             "internalName": "Slinger Mage",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Slinger Mage",
@@ -4072,26 +4095,29 @@
             ]
         },
         {
-            "internalName": "Smithing Golem",
+            "internalName": "Skybound Sorcerer",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Smithing Golem",
+            "displayName": "Skybound Sorcerer",
             "temple": "Magicks",
             "rarity": "Common",
             "tribes": [
+                "Scholar"
             ],
-            "cost": "2 Emerald Gems",
-            "power": "0",
-            "health": "2",
-            "flavor": "Hammering others into shape.",
+            "cost": "1 Garnet Gem",
+            "power": "2",
+            "health": "1",
+            "flavor": "The gems sustain flight, for now.",
             "token": "",
             "sigils": [
-                "Ironworks"
+                "Airborne",
+                "Gem Dependant"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Smithing-Golem-fb3e75d30e574149845b10e67d643cb5?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Skybound-Sorcerer-6f21570897ac4e33a312af2e89761057?pvs=23",
             "tags": [
                 "Magick",
-                "Common"
+                "Common",
+                "Scholar"
             ]
         },
         {
@@ -4120,25 +4146,24 @@
             ]
         },
         {
-            "internalName": "Skybound Sorcerer",
+            "internalName": "Shovel Mage",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Skybound Sorcerer",
+            "displayName": "Shovel Mage",
             "temple": "Magicks",
             "rarity": "Common",
             "tribes": [
                 "Scholar"
             ],
-            "cost": "1 Garnet Gem",
-            "power": "2",
+            "cost": "1 Amethyst Gem",
+            "power": "1",
             "health": "1",
-            "flavor": "The gems sustain flight, for now.",
+            "flavor": "More than willing to “Revisit” some old friends.",
             "token": "",
             "sigils": [
-                "Airborne",
-                "Gem Dependant"
+                "Bone Digger"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Skybound-Sorcerer-6f21570897ac4e33a312af2e89761057?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Shovel-Mage-6b3468a1a9c0425cabcdfda2da081aa1?pvs=23",
             "tags": [
                 "Magick",
                 "Common",
@@ -4169,31 +4194,6 @@
                 "Common",
                 "Reptile",
                 "Guardian"
-            ]
-        },
-        {
-            "internalName": "Shovel Mage",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Shovel Mage",
-            "temple": "Magicks",
-            "rarity": "Common",
-            "tribes": [
-                "Scholar"
-            ],
-            "cost": "1 Amethyst Gem",
-            "power": "1",
-            "health": "1",
-            "flavor": "More than willing to “Revisit” some old friends.",
-            "token": "",
-            "sigils": [
-                "Bone Digger"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Shovel-Mage-6b3468a1a9c0425cabcdfda2da081aa1?pvs=23",
-            "tags": [
-                "Magick",
-                "Common",
-                "Scholar"
             ]
         },
         {
@@ -4518,6 +4518,29 @@
             ]
         },
         {
+            "internalName": "Pot Of Red",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Pot Of Red",
+            "temple": "Magicks",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "1 Shattered Ruby Gem",
+            "power": "0",
+            "health": "1",
+            "flavor": "Now running a full clearance sale!",
+            "token": "",
+            "sigils": [
+                "Desiring"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Pot-Of-Red-f4a805768fd04d25a0f324cab283bece?pvs=23",
+            "tags": [
+                "Magick",
+                "Common"
+            ]
+        },
+        {
             "internalName": "Pot Of Yellow",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Pot Of Yellow",
@@ -4558,29 +4581,6 @@
             ],
             "artist": "",
             "wiki-page": "https://inscryption-pvp-wiki.notion.site/Pot-Of-Purple-37a4d172e5df496d8672de6b4455ad14?pvs=23",
-            "tags": [
-                "Magick",
-                "Common"
-            ]
-        },
-        {
-            "internalName": "Pot Of Red",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Pot Of Red",
-            "temple": "Magicks",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "1 Shattered Ruby Gem",
-            "power": "0",
-            "health": "1",
-            "flavor": "Now running a full clearance sale!",
-            "token": "",
-            "sigils": [
-                "Desiring"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Pot-Of-Red-f4a805768fd04d25a0f324cab283bece?pvs=23",
             "tags": [
                 "Magick",
                 "Common"
@@ -4779,6 +4779,30 @@
             ]
         },
         {
+            "internalName": "Muscle Mage",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Muscle Mage",
+            "temple": "Magicks",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "1 Garnet Gem",
+            "power": "2",
+            "health": "1",
+            "flavor": "Just loves to push people around.",
+            "token": "",
+            "sigils": [
+                "Cowardly",
+                "Hefty"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Muscle-Mage-eb5af212b48949c58993e6f45ad11ea3?pvs=23",
+            "tags": [
+                "Magick",
+                "Common"
+            ]
+        },
+        {
             "internalName": "Orange Mage",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Orange Mage",
@@ -4804,27 +4828,28 @@
             ]
         },
         {
-            "internalName": "Muscle Mage",
+            "internalName": "Mox Mage",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Muscle Mage",
+            "displayName": "Mox Mage",
             "temple": "Magicks",
             "rarity": "Common",
             "tribes": [
+                "Gem"
             ],
-            "cost": "1 Garnet Gem",
-            "power": "2",
-            "health": "1",
-            "flavor": "Just loves to push people around.",
+            "cost": "1 Shattered Ruby Gem",
+            "power": "1",
+            "health": "2",
+            "flavor": "A curious sight, a mox gained form.",
             "token": "",
             "sigils": [
-                "Cowardly",
-                "Hefty"
+                "Orange Gem"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Muscle-Mage-eb5af212b48949c58993e6f45ad11ea3?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Mox-Mage-82cc42a8abd4410bab7cb7f356b25c3f?pvs=23",
             "tags": [
                 "Magick",
-                "Common"
+                "Common",
+                "Gem"
             ]
         },
         {
@@ -4853,31 +4878,6 @@
                 "Common",
                 "Canine",
                 "Guardian"
-            ]
-        },
-        {
-            "internalName": "Mox Mage",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Mox Mage",
-            "temple": "Magicks",
-            "rarity": "Common",
-            "tribes": [
-                "Gem"
-            ],
-            "cost": "1 Shattered Ruby Gem",
-            "power": "1",
-            "health": "2",
-            "flavor": "A curious sight, a mox gained form.",
-            "token": "",
-            "sigils": [
-                "Orange Gem"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Mox-Mage-82cc42a8abd4410bab7cb7f356b25c3f?pvs=23",
-            "tags": [
-                "Magick",
-                "Common",
-                "Gem"
             ]
         },
         {
@@ -5006,32 +5006,6 @@
             ]
         },
         {
-            "internalName": "Maw Mage",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Maw Mage",
-            "temple": "Magicks",
-            "rarity": "Talking",
-            "tribes": [
-                "Guardian"
-            ],
-            "cost": "1 Garnet Gem",
-            "power": "2",
-            "health": "1",
-            "flavor": "Feed Me! Come on give me some food!",
-            "token": "",
-            "sigils": [
-                "Endless Hunger",
-                "Gem Dependent"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Maw-Mage-a39c158c3b0a4636b67ab0b1bc580e57?pvs=23",
-            "tags": [
-                "Magick",
-                "Talking",
-                "Guardian"
-            ]
-        },
-        {
             "internalName": "Mind Flayer",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Mind Flayer",
@@ -5079,6 +5053,32 @@
                 "Magick",
                 "Rare",
                 "Scholar"
+            ]
+        },
+        {
+            "internalName": "Maw Mage",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Maw Mage",
+            "temple": "Magicks",
+            "rarity": "Talking",
+            "tribes": [
+                "Guardian"
+            ],
+            "cost": "1 Garnet Gem",
+            "power": "2",
+            "health": "1",
+            "flavor": "Feed Me! Come on give me some food!",
+            "token": "",
+            "sigils": [
+                "Endless Hunger",
+                "Gem Dependent"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Maw-Mage-a39c158c3b0a4636b67ab0b1bc580e57?pvs=23",
+            "tags": [
+                "Magick",
+                "Talking",
+                "Guardian"
             ]
         },
         {
@@ -5260,31 +5260,6 @@
             ]
         },
         {
-            "internalName": "Master Greed",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Master Greed",
-            "temple": "Magicks",
-            "rarity": "Rare",
-            "tribes": [
-                "Scholar"
-            ],
-            "cost": "1 Emerald Gem, 1 Garnet Gem",
-            "power": "0",
-            "health": "4",
-            "flavor": "Magick, mox, cards, you want it? He has it…",
-            "token": "",
-            "sigils": [
-                "Gem Gamble"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Master-Greed-61f7a35cb60d4d7d9762b2e0e788e008?pvs=23",
-            "tags": [
-                "Magick",
-                "Rare",
-                "Scholar"
-            ]
-        },
-        {
             "internalName": "Master Goranj",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Master Goranj",
@@ -5307,6 +5282,31 @@
                 "Magick",
                 "Rare",
                 "Guardian"
+            ]
+        },
+        {
+            "internalName": "Master Greed",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Master Greed",
+            "temple": "Magicks",
+            "rarity": "Rare",
+            "tribes": [
+                "Scholar"
+            ],
+            "cost": "1 Emerald Gem, 1 Garnet Gem",
+            "power": "0",
+            "health": "4",
+            "flavor": "Magick, mox, cards, you want it? He has it…",
+            "token": "",
+            "sigils": [
+                "Gem Gamble"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Master-Greed-61f7a35cb60d4d7d9762b2e0e788e008?pvs=23",
+            "tags": [
+                "Magick",
+                "Rare",
+                "Scholar"
             ]
         },
         {
@@ -5412,32 +5412,6 @@
             ]
         },
         {
-            "internalName": "Mass Of Marrow",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Mass Of Marrow",
-            "temple": "Magicks",
-            "rarity": "Common",
-            "tribes": [
-                "Skeletal",
-                "Guardian"
-            ],
-            "cost": "1 Amethyst Gem, 7 Bones",
-            "power": "3",
-            "health": "5",
-            "flavor": "A shambling conglomeration of bones.",
-            "token": "",
-            "sigils": [
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Mass-Of-Marrow-75f928d5a71e4028abf5769a7f5db232?pvs=23",
-            "tags": [
-                "Magick",
-                "Common",
-                "Skeletal",
-                "Guardian"
-            ]
-        },
-        {
             "internalName": "Master Belle",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Master Belle",
@@ -5461,6 +5435,32 @@
                 "Magick",
                 "Rare",
                 "Scholar"
+            ]
+        },
+        {
+            "internalName": "Mass Of Marrow",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Mass Of Marrow",
+            "temple": "Magicks",
+            "rarity": "Common",
+            "tribes": [
+                "Skeletal",
+                "Guardian"
+            ],
+            "cost": "1 Amethyst Gem, 7 Bones",
+            "power": "3",
+            "health": "5",
+            "flavor": "A shambling conglomeration of bones.",
+            "token": "",
+            "sigils": [
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Mass-Of-Marrow-75f928d5a71e4028abf5769a7f5db232?pvs=23",
+            "tags": [
+                "Magick",
+                "Common",
+                "Skeletal",
+                "Guardian"
             ]
         },
         {
@@ -5687,6 +5687,30 @@
             ]
         },
         {
+            "internalName": "Kablooie Conjurer",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Kablooie Conjurer",
+            "temple": "Magicks",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "1 Shattered Topaz Gem",
+            "power": "0",
+            "health": "1",
+            "flavor": "The magic was too much for them to handle.",
+            "token": "",
+            "sigils": [
+                "Brittle",
+                "Detonator"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Kablooie-Conjurer-5460d218095d49f7848c3ed1b83ee88b?pvs=23",
+            "tags": [
+                "Magick",
+                "Common"
+            ]
+        },
+        {
             "internalName": "Lazuli Construct",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Lazuli Construct",
@@ -5713,27 +5737,29 @@
             ]
         },
         {
-            "internalName": "Kablooie Conjurer",
+            "internalName": "Iron Maiden",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Kablooie Conjurer",
+            "displayName": "Iron Maiden",
             "temple": "Magicks",
             "rarity": "Common",
             "tribes": [
+                "Guardian"
             ],
-            "cost": "1 Shattered Topaz Gem",
-            "power": "0",
+            "cost": "2 Ruby Gems",
+            "power": "1",
             "health": "1",
-            "flavor": "The magic was too much for them to handle.",
+            "flavor": "For those pupils who get out of line.",
             "token": "",
             "sigils": [
-                "Brittle",
-                "Detonator"
+                "Armored",
+                "Steel Trap"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Kablooie-Conjurer-5460d218095d49f7848c3ed1b83ee88b?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Iron-Maiden-993505d59cb6412887f9ee49f36ef69d?pvs=23",
             "tags": [
                 "Magick",
-                "Common"
+                "Common",
+                "Guardian"
             ]
         },
         {
@@ -5759,32 +5785,6 @@
                 "Magick",
                 "Common",
                 "Scholar"
-            ]
-        },
-        {
-            "internalName": "Iron Maiden",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Iron Maiden",
-            "temple": "Magicks",
-            "rarity": "Common",
-            "tribes": [
-                "Guardian"
-            ],
-            "cost": "2 Ruby Gems",
-            "power": "1",
-            "health": "1",
-            "flavor": "For those pupils who get out of line.",
-            "token": "",
-            "sigils": [
-                "Armored",
-                "Steel Trap"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Iron-Maiden-993505d59cb6412887f9ee49f36ef69d?pvs=23",
-            "tags": [
-                "Magick",
-                "Common",
-                "Guardian"
             ]
         },
         {
@@ -5885,29 +5885,6 @@
             ]
         },
         {
-            "internalName": "Guardian Mage",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Guardian Mage",
-            "temple": "Magicks",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "1 Ruby Gem",
-            "power": "1",
-            "health": "1",
-            "flavor": "Protective of what fuels their magic.",
-            "token": "",
-            "sigils": [
-                "Gem Guardian"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Guardian-Mage-49d25769d3294aabacd09b59fe46b2bb?pvs=23",
-            "tags": [
-                "Magick",
-                "Common"
-            ]
-        },
-        {
             "internalName": "Grielo’s Mox",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Grielo’s Mox",
@@ -5931,6 +5908,29 @@
                 "Magick",
                 "Rare",
                 "Gem"
+            ]
+        },
+        {
+            "internalName": "Guardian Mage",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Guardian Mage",
+            "temple": "Magicks",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "1 Ruby Gem",
+            "power": "1",
+            "health": "1",
+            "flavor": "Protective of what fuels their magic.",
+            "token": "",
+            "sigils": [
+                "Gem Guardian"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Guardian-Mage-49d25769d3294aabacd09b59fe46b2bb?pvs=23",
+            "tags": [
+                "Magick",
+                "Common"
             ]
         },
         {
@@ -6008,6 +6008,29 @@
             ]
         },
         {
+            "internalName": "Gourmage",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Gourmage",
+            "temple": "Magicks",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "1 Emerald Gem",
+            "power": "1",
+            "health": "1",
+            "flavor": "Engorged, driven by only hunger.",
+            "token": "",
+            "sigils": [
+                "Enlarge"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Gourmage-56d410e333fa43e9b2bc27e119c072fa?pvs=23",
+            "tags": [
+                "Magick",
+                "Common"
+            ]
+        },
+        {
             "internalName": "Goranj’s Mox",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Gornaj’s Mox",
@@ -6029,29 +6052,6 @@
             "tags": [
                 "Magick",
                 "Rare"
-            ]
-        },
-        {
-            "internalName": "Gourmage",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Gourmage",
-            "temple": "Magicks",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "1 Emerald Gem",
-            "power": "1",
-            "health": "1",
-            "flavor": "Engorged, driven by only hunger.",
-            "token": "",
-            "sigils": [
-                "Enlarge"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Gourmage-56d410e333fa43e9b2bc27e119c072fa?pvs=23",
-            "tags": [
-                "Magick",
-                "Common"
             ]
         },
         {
@@ -6129,31 +6129,6 @@
             ]
         },
         {
-            "internalName": "Gembound Ripper",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Gembound Ripper",
-            "temple": "Magicks",
-            "rarity": "Rare",
-            "tribes": [
-                "Guardian"
-            ],
-            "cost": "2 Emerald Gems",
-            "power": "2",
-            "health": "1",
-            "flavor": "Frail, but powerful beyond belief.",
-            "token": "",
-            "sigils": [
-                "Gembound"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Gembound-Ripper-ac41f05693a8428fb273c6358e30d479?pvs=23",
-            "tags": [
-                "Magick",
-                "Rare",
-                "Guardian"
-            ]
-        },
-        {
             "internalName": "Gem Pillar",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Gem Pillar",
@@ -6178,26 +6153,28 @@
             ]
         },
         {
-            "internalName": "Gem Devourer",
+            "internalName": "Gembound Ripper",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Gem Devourer",
+            "displayName": "Gembound Ripper",
             "temple": "Magicks",
-            "rarity": "Common",
+            "rarity": "Rare",
             "tribes": [
+                "Guardian"
             ],
             "cost": "2 Emerald Gems",
             "power": "2",
             "health": "1",
-            "flavor": "Munching on those delicious gems.",
+            "flavor": "Frail, but powerful beyond belief.",
             "token": "",
             "sigils": [
-                "Mox Eater"
+                "Gembound"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Gem-Devourer-9e3799d554ec478094bb8e595a61e74c?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Gembound-Ripper-ac41f05693a8428fb273c6358e30d479?pvs=23",
             "tags": [
                 "Magick",
-                "Common"
+                "Rare",
+                "Guardian"
             ]
         },
         {
@@ -6248,28 +6225,26 @@
             ]
         },
         {
-            "internalName": "Garnet Mox",
+            "internalName": "Gem Devourer",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Garnet Mox",
+            "displayName": "Gem Devourer",
             "temple": "Magicks",
-            "rarity": "Side-Deck",
+            "rarity": "Common",
             "tribes": [
-                "Gem"
             ],
-            "cost": "Free",
-            "power": "0",
+            "cost": "2 Emerald Gems",
+            "power": "2",
             "health": "1",
-            "flavor": "A conduit for garnet magicks",
+            "flavor": "Munching on those delicious gems.",
             "token": "",
             "sigils": [
-                "Red Gem"
+                "Mox Eater"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Garnet-Mox-705b1af5d14d423c8b52229d068dc75d?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Gem-Devourer-9e3799d554ec478094bb8e595a61e74c?pvs=23",
             "tags": [
                 "Magick",
-                "Side-Deck",
-                "Gem"
+                "Common"
             ]
         },
         {
@@ -6295,6 +6270,31 @@
                 "Magick",
                 "Common",
                 "Scholar"
+            ]
+        },
+        {
+            "internalName": "Garnet Mox",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Garnet Mox",
+            "temple": "Magicks",
+            "rarity": "Side-Deck",
+            "tribes": [
+                "Gem"
+            ],
+            "cost": "Free",
+            "power": "0",
+            "health": "1",
+            "flavor": "A conduit for garnet magicks",
+            "token": "",
+            "sigils": [
+                "Red Gem"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Garnet-Mox-705b1af5d14d423c8b52229d068dc75d?pvs=23",
+            "tags": [
+                "Magick",
+                "Side-Deck",
+                "Gem"
             ]
         },
         {
@@ -6347,29 +6347,6 @@
             ]
         },
         {
-            "internalName": "Faberge Frog",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Faberge Frog",
-            "temple": "Magicks",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "1 Shattered Emerald Gem",
-            "power": "0",
-            "health": "1",
-            "flavor": "Small magick from a small form.",
-            "token": "",
-            "sigils": [
-                "Blood Bloated"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Faberge-Frog-fe9193bf4e9a4fe2b9f926417bb3058d?pvs=23",
-            "tags": [
-                "Magick",
-                "Common"
-            ]
-        },
-        {
             "internalName": "Erratic Scholar",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Erratic Scholar",
@@ -6388,6 +6365,29 @@
             ],
             "artist": "",
             "wiki-page": "https://inscryption-pvp-wiki.notion.site/Erratic-Scholar-85bfc8bf756d44a586649ff140992d49?pvs=23",
+            "tags": [
+                "Magick",
+                "Common"
+            ]
+        },
+        {
+            "internalName": "Faberge Frog",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Faberge Frog",
+            "temple": "Magicks",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "1 Shattered Emerald Gem",
+            "power": "0",
+            "health": "1",
+            "flavor": "Small magick from a small form.",
+            "token": "",
+            "sigils": [
+                "Blood Bloated"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Faberge-Frog-fe9193bf4e9a4fe2b9f926417bb3058d?pvs=23",
             "tags": [
                 "Magick",
                 "Common"
@@ -6418,29 +6418,6 @@
             ]
         },
         {
-            "internalName": "Enchanter",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Enchanter",
-            "temple": "Magicks",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "2 Emerald Gems",
-            "power": "1",
-            "health": "2",
-            "flavor": "Not one for working alone.",
-            "token": "",
-            "sigils": [
-                "Pillar Animator"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Enchanter-31d6969fdcb744cbaa79c0a6e0155bcb?pvs=23",
-            "tags": [
-                "Magick",
-                "Common"
-            ]
-        },
-        {
             "internalName": "Emerald Mox",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Emerald Mox",
@@ -6459,6 +6436,29 @@
             ],
             "artist": "",
             "wiki-page": "https://inscryption-pvp-wiki.notion.site/Emerald-Mox-2ababcc86c0d48bb80aaefb712cb64a1?pvs=23",
+            "tags": [
+                "Magick",
+                "Common"
+            ]
+        },
+        {
+            "internalName": "Enchanter",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Enchanter",
+            "temple": "Magicks",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "2 Emerald Gems",
+            "power": "1",
+            "health": "2",
+            "flavor": "Not one for working alone.",
+            "token": "",
+            "sigils": [
+                "Pillar Animator"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Enchanter-31d6969fdcb744cbaa79c0a6e0155bcb?pvs=23",
             "tags": [
                 "Magick",
                 "Common"
@@ -6681,29 +6681,6 @@
             ]
         },
         {
-            "internalName": "Dark Sage",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Dark Sage",
-            "temple": "Magicks",
-            "rarity": "Talking",
-            "tribes": [
-            ],
-            "cost": "1 Emerald Gem",
-            "power": "0",
-            "health": "2",
-            "flavor": "Golly! So many new faces to see!",
-            "token": "",
-            "sigils": [
-                "Comforting Aura"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Dark-Sage-f7d3670f49654554824ea62534e8ff49?pvs=23",
-            "tags": [
-                "Magick",
-                "Talking"
-            ]
-        },
-        {
             "internalName": "Dark Lord",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Dark Lord",
@@ -6725,6 +6702,29 @@
             "tags": [
                 "Magick",
                 "Common"
+            ]
+        },
+        {
+            "internalName": "Dark Sage",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Dark Sage",
+            "temple": "Magicks",
+            "rarity": "Talking",
+            "tribes": [
+            ],
+            "cost": "1 Emerald Gem",
+            "power": "0",
+            "health": "2",
+            "flavor": "Golly! So many new faces to see!",
+            "token": "",
+            "sigils": [
+                "Comforting Aura"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Dark-Sage-f7d3670f49654554824ea62534e8ff49?pvs=23",
+            "tags": [
+                "Magick",
+                "Talking"
             ]
         },
         {
@@ -6802,29 +6802,6 @@
             ]
         },
         {
-            "internalName": "Cerebral Swarm",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Cerebral Swarm",
-            "temple": "Magicks",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "1 Blood, 1 Amethyst Gem",
-            "power": "X",
-            "health": "1",
-            "flavor": "Abominations against nature.",
-            "token": "",
-            "sigils": [
-                "Psionic Guidance"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Cerebral-Swarm-d55432ca14d64c64ad0022d9a08a3bca?pvs=23",
-            "tags": [
-                "Magick",
-                "Common"
-            ]
-        },
-        {
             "internalName": "Chaos Sorcerer",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Chaos Sorcerer",
@@ -6842,6 +6819,29 @@
             ],
             "artist": "",
             "wiki-page": "https://inscryption-pvp-wiki.notion.site/Chaos-Sorcerer-40fda6e968004e86b81446aa4c89ef2c?pvs=23",
+            "tags": [
+                "Magick",
+                "Common"
+            ]
+        },
+        {
+            "internalName": "Cerebral Swarm",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Cerebral Swarm",
+            "temple": "Magicks",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "1 Blood, 1 Amethyst Gem",
+            "power": "X",
+            "health": "1",
+            "flavor": "Abominations against nature.",
+            "token": "",
+            "sigils": [
+                "Psionic Guidance"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Cerebral-Swarm-d55432ca14d64c64ad0022d9a08a3bca?pvs=23",
             "tags": [
                 "Magick",
                 "Common"
@@ -6995,30 +6995,6 @@
             ]
         },
         {
-            "internalName": "Bleene’s Mox",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Bleene’s Mox",
-            "temple": "Magicks",
-            "rarity": "Rare",
-            "tribes": [
-            ],
-            "cost": "Free",
-            "power": "0",
-            "health": "2",
-            "flavor": "Created by bleene to focus their mind.",
-            "token": "",
-            "sigils": [
-                "Blue Gem",
-                "Green Gem"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Bleene-s-Mox-523d710c36b643dd87195c1970c402eb?pvs=23",
-            "tags": [
-                "Magick",
-                "Rare"
-            ]
-        },
-        {
             "internalName": "Bloating Pillar",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Bloating Pillar",
@@ -7040,6 +7016,30 @@
             "tags": [
                 "Magick",
                 "Common"
+            ]
+        },
+        {
+            "internalName": "Bleene’s Mox",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Bleene’s Mox",
+            "temple": "Magicks",
+            "rarity": "Rare",
+            "tribes": [
+            ],
+            "cost": "Free",
+            "power": "0",
+            "health": "2",
+            "flavor": "Created by bleene to focus their mind.",
+            "token": "",
+            "sigils": [
+                "Blue Gem",
+                "Green Gem"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Bleene-s-Mox-523d710c36b643dd87195c1970c402eb?pvs=23",
+            "tags": [
+                "Magick",
+                "Rare"
             ]
         },
         {
@@ -7121,6 +7121,28 @@
             ]
         },
         {
+            "internalName": "Beast Mage",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Beast Mage",
+            "temple": "Magicks",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "2 Garnet Gems",
+            "power": "3",
+            "health": "2",
+            "flavor": "Powerful and friendly- gives strong hugs.",
+            "token": "",
+            "sigils": [
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Beast-Mage-1e7bab7aca554c7fb431984a5e13a245?pvs=23",
+            "tags": [
+                "Magick",
+                "Common"
+            ]
+        },
+        {
             "internalName": "Automatox",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Automatox",
@@ -7139,28 +7161,6 @@
             ],
             "artist": "",
             "wiki-page": "https://inscryption-pvp-wiki.notion.site/Automatox-6b24f1d22a534c95a8f1439299846c4b?pvs=23",
-            "tags": [
-                "Magick",
-                "Common"
-            ]
-        },
-        {
-            "internalName": "Beast Mage",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Beast Mage",
-            "temple": "Magicks",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "2 Garnet Gems",
-            "power": "3",
-            "health": "2",
-            "flavor": "Powerful and friendly- gives strong hugs.",
-            "token": "",
-            "sigils": [
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Beast-Mage-1e7bab7aca554c7fb431984a5e13a245?pvs=23",
             "tags": [
                 "Magick",
                 "Common"
@@ -7240,6 +7240,31 @@
             ]
         },
         {
+            "internalName": "Amethyst Mox",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Amethyst Mox",
+            "temple": "Magicks",
+            "rarity": "Side-Deck",
+            "tribes": [
+                "Gem"
+            ],
+            "cost": "Free",
+            "power": "0",
+            "health": "1",
+            "flavor": "A conduit for amethyst magicks",
+            "token": "",
+            "sigils": [
+                "Purple Gem"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Amethyst-Mox-4eef18fe543f412e87dc31a09cb50257?pvs=23",
+            "tags": [
+                "Magick",
+                "Common",
+                "Gem"
+            ]
+        },
+        {
             "internalName": "Amalgamage",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Amalgamage",
@@ -7265,31 +7290,6 @@
                 "Rare",
                 "Scholar",
                 "Guardian"
-            ]
-        },
-        {
-            "internalName": "Amethyst Mox",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Amethyst Mox",
-            "temple": "Magicks",
-            "rarity": "Side-Deck",
-            "tribes": [
-                "Gem"
-            ],
-            "cost": "Free",
-            "power": "0",
-            "health": "1",
-            "flavor": "A conduit for amethyst magicks",
-            "token": "",
-            "sigils": [
-                "Purple Gem"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Amethyst-Mox-4eef18fe543f412e87dc31a09cb50257?pvs=23",
-            "tags": [
-                "Magick",
-                "Common",
-                "Gem"
             ]
         },
         {
@@ -7635,6 +7635,30 @@
             ]
         },
         {
+            "internalName": "Spore Mice",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Spore Mice",
+            "temple": "Terrain/Extra",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "2 Blood",
+            "power": "1",
+            "health": "2",
+            "flavor": "What has happened to these creatures?",
+            "token": "",
+            "sigils": [
+                "Fecundity",
+                "Corpse Eater"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Spore-Mice-91f34a4ab0d04020945b4a87c647d475?pvs=23",
+            "tags": [
+                "Beast",
+                "Common"
+            ]
+        },
+        {
             "internalName": "Spore Mage",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Spore Mage",
@@ -7738,6 +7762,30 @@
             ]
         },
         {
+            "internalName": "Reginald",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Reginald",
+            "temple": "Terrain/Extra",
+            "rarity": "Deathcard",
+            "tribes": [
+            ],
+            "cost": "3 Bones",
+            "power": "1",
+            "health": "3",
+            "flavor": "Your patronage is valued highly.",
+            "token": "",
+            "sigils": [
+                "Touch Of Death",
+                "Blood Lust"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Reginald-bc106aa39a34432391d4cc23d4a4defe?pvs=23",
+            "tags": [
+                "Beast",
+                "Deathcard"
+            ]
+        },
+        {
             "internalName": "Ryan",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Ryan",
@@ -7762,48 +7810,24 @@
             ]
         },
         {
-            "internalName": "Spore Mice",
+            "internalName": "Nills",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Spore Mice",
-            "temple": "Terrain/Extra",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "2 Blood",
-            "power": "1",
-            "health": "2",
-            "flavor": "What has happened to these creatures?",
-            "token": "",
-            "sigils": [
-                "Fecundity",
-                "Corpse Eater"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Spore-Mice-91f34a4ab0d04020945b4a87c647d475?pvs=23",
-            "tags": [
-                "Beast",
-                "Common"
-            ]
-        },
-        {
-            "internalName": "Reginald",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Reginald",
+            "displayName": "Nills",
             "temple": "Terrain/Extra",
             "rarity": "Deathcard",
             "tribes": [
             ],
-            "cost": "3 Bones",
-            "power": "1",
-            "health": "3",
-            "flavor": "Your patronage is valued highly.",
+            "cost": "6 Bones",
+            "power": "2",
+            "health": "1",
+            "flavor": "Let’s make a deal…",
             "token": "",
             "sigils": [
-                "Touch Of Death",
-                "Blood Lust"
+                "Steel Trap",
+                "Unkillable"
             ],
             "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Reginald-bc106aa39a34432391d4cc23d4a4defe?pvs=23",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Nills-5153a10b5d944d7989307a8cfe6058cf?pvs=23",
             "tags": [
                 "Beast",
                 "Deathcard"
@@ -7830,30 +7854,6 @@
             "tags": [
                 "Terrain",
                 "Common"
-            ]
-        },
-        {
-            "internalName": "Nills",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Nills",
-            "temple": "Terrain/Extra",
-            "rarity": "Deathcard",
-            "tribes": [
-            ],
-            "cost": "6 Bones",
-            "power": "2",
-            "health": "1",
-            "flavor": "Let’s make a deal…",
-            "token": "",
-            "sigils": [
-                "Steel Trap",
-                "Unkillable"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Nills-5153a10b5d944d7989307a8cfe6058cf?pvs=23",
-            "tags": [
-                "Beast",
-                "Deathcard"
             ]
         },
         {
@@ -8213,30 +8213,6 @@
             ]
         },
         {
-            "internalName": "Burrowing Trap",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Burrowing Trap",
-            "temple": "Terrain/Extra",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "2 Energy",
-            "power": "0",
-            "health": "5",
-            "flavor": "Ever the favorite of the trapper.",
-            "token": "",
-            "sigils": [
-                "Steel Trap",
-                "Burrower"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Burrowing-Trap-46d30c1887e34b178ad3af88e9947ca1?pvs=23",
-            "tags": [
-                "Terrain",
-                "Common"
-            ]
-        },
-        {
             "internalName": "Caged Wolf",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Caged Wolf",
@@ -8263,29 +8239,6 @@
             ]
         },
         {
-            "internalName": "Broken Egg",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Broken Egg",
-            "temple": "Terrain/Extra",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "Free",
-            "power": "0",
-            "health": "1",
-            "flavor": "Not all birds are destined to fly.",
-            "token": "",
-            "sigils": [
-                "Bloodless"
-            ],
-            "artist": "",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Broken-Egg-eb9d5c4c45e34525a113ae9af58a94c6?pvs=23",
-            "tags": [
-                "Terrain",
-                "Common"
-            ]
-        },
-        {
             "internalName": "Bryce",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Bryce",
@@ -8306,6 +8259,53 @@
             "tags": [
                 "Beast",
                 "Deathcard"
+            ]
+        },
+        {
+            "internalName": "Burrowing Trap",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Burrowing Trap",
+            "temple": "Terrain/Extra",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "2 Energy",
+            "power": "0",
+            "health": "5",
+            "flavor": "Ever the favorite of the trapper.",
+            "token": "",
+            "sigils": [
+                "Steel Trap",
+                "Burrower"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Burrowing-Trap-46d30c1887e34b178ad3af88e9947ca1?pvs=23",
+            "tags": [
+                "Terrain",
+                "Common"
+            ]
+        },
+        {
+            "internalName": "Broken Egg",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Broken Egg",
+            "temple": "Terrain/Extra",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "Free",
+            "power": "0",
+            "health": "1",
+            "flavor": "Not all birds are destined to fly.",
+            "token": "",
+            "sigils": [
+                "Bloodless"
+            ],
+            "artist": "",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Broken-Egg-eb9d5c4c45e34525a113ae9af58a94c6?pvs=23",
+            "tags": [
+                "Terrain",
+                "Common"
             ]
         },
         {
@@ -8499,6 +8499,28 @@
             ]
         },
         {
+            "internalName": "Urayuli",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Urayuli",
+            "temple": "Beast",
+            "rarity": "Rare",
+            "tribes": [
+            ],
+            "cost": "4 Blood",
+            "power": "7",
+            "health": "7",
+            "flavor": "This level of brutality needs no words.",
+            "token": "",
+            "sigils": [
+            ],
+            "artist": "Pixel Profligate",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Urayuli-157538fc9aac44a995bd3c0771d60123?pvs=23",
+            "tags": [
+                "Beast",
+                "Rare"
+            ]
+        },
+        {
             "internalName": "Turkey Vulture",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Turkey Vulture",
@@ -8521,28 +8543,6 @@
                 "Beast",
                 "Common",
                 "Avian"
-            ]
-        },
-        {
-            "internalName": "Urayuli",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Urayuli",
-            "temple": "Beast",
-            "rarity": "Rare",
-            "tribes": [
-            ],
-            "cost": "4 Blood",
-            "power": "7",
-            "health": "7",
-            "flavor": "This level of brutality needs no words.",
-            "token": "",
-            "sigils": [
-            ],
-            "artist": "Pixel Profligate",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Urayuli-157538fc9aac44a995bd3c0771d60123?pvs=23",
-            "tags": [
-                "Beast",
-                "Rare"
             ]
         },
         {
@@ -8667,6 +8667,28 @@
             ]
         },
         {
+            "internalName": "Squirrel",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Squirrel",
+            "temple": "Beast",
+            "rarity": "Side-Deck",
+            "tribes": [
+            ],
+            "cost": "Free",
+            "power": "0",
+            "health": "1",
+            "flavor": "Small, frail, but ever so useful.",
+            "token": "",
+            "sigils": [
+            ],
+            "artist": "Pixel Profligate",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Squirrel-Ball-3f9ffca735ce4ab8b38832b573b8b62f?pvs=23",
+            "tags": [
+                "Beast",
+                "Side-Deck"
+            ]
+        },
+        {
             "internalName": "Squirrel Ball",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Squirrel Ball",
@@ -8687,28 +8709,6 @@
             "tags": [
                 "Beast",
                 "Common"
-            ]
-        },
-        {
-            "internalName": "Squirrel",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Squirrel",
-            "temple": "Beast",
-            "rarity": "Side-Deck",
-            "tribes": [
-            ],
-            "cost": "Free",
-            "power": "0",
-            "health": "1",
-            "flavor": "Small, frail, but ever so useful.",
-            "token": "",
-            "sigils": [
-            ],
-            "artist": "Pixel Profligate",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Squirrel-Ball-3f9ffca735ce4ab8b38832b573b8b62f?pvs=23",
-            "tags": [
-                "Beast",
-                "Side-Deck"
             ]
         },
         {
@@ -8808,6 +8808,29 @@
             ]
         },
         {
+            "internalName": "River Otter",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "River Otter",
+            "temple": "Beast",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "1 Blood",
+            "power": "1",
+            "health": "1",
+            "flavor": "Elusive, but not very menacing.",
+            "token": "",
+            "sigils": [
+                "Waterborne"
+            ],
+            "artist": "Pixel Profligate",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/River-Otter-4752ab5083dc4a77a836de7cfb0798e1?pvs=23",
+            "tags": [
+                "Beast",
+                "Common"
+            ]
+        },
+        {
             "internalName": "River Snapper",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "River Snapper",
@@ -8829,29 +8852,6 @@
                 "Beast",
                 "Common",
                 "Reptile"
-            ]
-        },
-        {
-            "internalName": "River Otter",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "River Otter",
-            "temple": "Beast",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "1 Blood",
-            "power": "1",
-            "health": "1",
-            "flavor": "Elusive, but not very menacing.",
-            "token": "",
-            "sigils": [
-                "Waterborne"
-            ],
-            "artist": "Pixel Profligate",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/River-Otter-4752ab5083dc4a77a836de7cfb0798e1?pvs=23",
-            "tags": [
-                "Beast",
-                "Common"
             ]
         },
         {
@@ -8930,30 +8930,6 @@
             ]
         },
         {
-            "internalName": "Rattler",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Rattler",
-            "temple": "Beast",
-            "rarity": "Common",
-            "tribes": [
-                "Reptile"
-            ],
-            "cost": "6 Bones",
-            "power": "3",
-            "health": "1",
-            "flavor": "Brittle, if you can survive its bite.",
-            "token": "",
-            "sigils": [
-            ],
-            "artist": "Pixel Profligate",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Rattler-b44fc39e10b5423998505df6ee161b69?pvs=23",
-            "tags": [
-                "Beast",
-                "Common",
-                "Reptile"
-            ]
-        },
-        {
             "internalName": "Raven Egg",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Raven Egg",
@@ -8976,6 +8952,30 @@
                 "Beast",
                 "Common",
                 "Avian"
+            ]
+        },
+        {
+            "internalName": "Rattler",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Rattler",
+            "temple": "Beast",
+            "rarity": "Common",
+            "tribes": [
+                "Reptile"
+            ],
+            "cost": "6 Bones",
+            "power": "3",
+            "health": "1",
+            "flavor": "Brittle, if you can survive its bite.",
+            "token": "",
+            "sigils": [
+            ],
+            "artist": "Pixel Profligate",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Rattler-b44fc39e10b5423998505df6ee161b69?pvs=23",
+            "tags": [
+                "Beast",
+                "Common",
+                "Reptile"
             ]
         },
         {
@@ -9117,6 +9117,28 @@
             ]
         },
         {
+            "internalName": "Opossum",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Opossum",
+            "temple": "Beast",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "2 Bones",
+            "power": "1",
+            "health": "1",
+            "flavor": "Resourceful, weak, but endearing.",
+            "token": "",
+            "sigils": [
+            ],
+            "artist": "Pixel Profligate",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Opossum-e40ec2b2b0674b7c8faac81e5315dae4?pvs=23",
+            "tags": [
+                "Beast",
+                "Common"
+            ]
+        },
+        {
             "internalName": "Pack Mule",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Pack Mule",
@@ -9140,28 +9162,6 @@
                 "Beast",
                 "Common",
                 "Hooved"
-            ]
-        },
-        {
-            "internalName": "Opossum",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Opossum",
-            "temple": "Beast",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "2 Bones",
-            "power": "1",
-            "health": "1",
-            "flavor": "Resourceful, weak, but endearing.",
-            "token": "",
-            "sigils": [
-            ],
-            "artist": "Pixel Profligate",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Opossum-e40ec2b2b0674b7c8faac81e5315dae4?pvs=23",
-            "tags": [
-                "Beast",
-                "Common"
             ]
         },
         {
@@ -9211,29 +9211,6 @@
             ]
         },
         {
-            "internalName": "Mole",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Mole",
-            "temple": "Beast",
-            "rarity": "Common",
-            "tribes": [
-            ],
-            "cost": "1 Blood",
-            "power": "0",
-            "health": "4",
-            "flavor": "Blind, but seemingly omnipresent.",
-            "token": "",
-            "sigils": [
-                "Burrower"
-            ],
-            "artist": "Pixel Profligate",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Mole-6dcd570acfaa42fcae4a2a4bf50067b2?pvs=23",
-            "tags": [
-                "Beast",
-                "Common"
-            ]
-        },
-        {
             "internalName": "Moose Buck",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Moose Buck",
@@ -9257,6 +9234,29 @@
                 "Beast",
                 "Common",
                 "Hooved"
+            ]
+        },
+        {
+            "internalName": "Mole",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Mole",
+            "temple": "Beast",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "1 Blood",
+            "power": "0",
+            "health": "4",
+            "flavor": "Blind, but seemingly omnipresent.",
+            "token": "",
+            "sigils": [
+                "Burrower"
+            ],
+            "artist": "Pixel Profligate",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Mole-6dcd570acfaa42fcae4a2a4bf50067b2?pvs=23",
+            "tags": [
+                "Beast",
+                "Common"
             ]
         },
         {
@@ -9355,29 +9355,6 @@
             ]
         },
         {
-            "internalName": "Mantis God",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Mantis God",
-            "temple": "Beast",
-            "rarity": "Rare",
-            "tribes": [
-            ],
-            "cost": "2 Blood",
-            "power": "1",
-            "health": "1",
-            "flavor": "A perfect incarnation of terror.",
-            "token": "",
-            "sigils": [
-                "Trifurcated Strike"
-            ],
-            "artist": "Pixel Profligate",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Mantis-God-6618d7a3b4b54fabb9d3f8accb104086?pvs=23",
-            "tags": [
-                "Beast",
-                "Rare"
-            ]
-        },
-        {
             "internalName": "Magpie",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Magpie",
@@ -9401,6 +9378,53 @@
                 "Beast",
                 "Common",
                 "Avian"
+            ]
+        },
+        {
+            "internalName": "Mantis God",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Mantis God",
+            "temple": "Beast",
+            "rarity": "Rare",
+            "tribes": [
+            ],
+            "cost": "2 Blood",
+            "power": "1",
+            "health": "1",
+            "flavor": "A perfect incarnation of terror.",
+            "token": "",
+            "sigils": [
+                "Trifurcated Strike"
+            ],
+            "artist": "Pixel Profligate",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Mantis-God-6618d7a3b4b54fabb9d3f8accb104086?pvs=23",
+            "tags": [
+                "Beast",
+                "Rare"
+            ]
+        },
+        {
+            "internalName": "Leuchloridium",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Leuchloridium",
+            "temple": "Beast",
+            "rarity": "Common",
+            "tribes": [
+            ],
+            "cost": "2 Blood",
+            "power": "0",
+            "health": "5",
+            "flavor": "Drawing the eyes of hungry beasts",
+            "token": "",
+            "sigils": [
+                "Green Gem",
+                "Taunt"
+            ],
+            "artist": "Synthia_2000",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Leuchloridium-3b4ebf816b43408dbaf971454e90a5e8?pvs=23",
+            "tags": [
+                "Beast",
+                "Common"
             ]
         },
         {
@@ -9429,27 +9453,28 @@
             ]
         },
         {
-            "internalName": "Leuchloridium",
+            "internalName": "Hrokkall",
             "from": "Desaft’s Mod (CTI)",
-            "displayName": "Leuchloridium",
+            "displayName": "Hrokkall",
             "temple": "Beast",
-            "rarity": "Common",
+            "rarity": "Rare",
             "tribes": [
             ],
-            "cost": "2 Blood",
-            "power": "0",
-            "health": "5",
-            "flavor": "Drawing the eyes of hungry beasts",
+            "cost": "1 Blood",
+            "power": "1",
+            "health": "1",
+            "flavor": "Vicious in appearance, frail in nature.",
             "token": "",
             "sigils": [
-                "Green Gem",
-                "Taunt"
+                "Waterborne",
+                "Overclocked"
             ],
-            "artist": "Synthia_2000",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Leuchloridium-3b4ebf816b43408dbaf971454e90a5e8?pvs=23",
+            "artist": "Pixel Profligate",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Hrokkall-14208c0a1e7c4821aedcaed7455995e8?pvs=23",
             "tags": [
                 "Beast",
-                "Common"
+                "Common",
+                "Avian"
             ]
         },
         {
@@ -9472,31 +9497,6 @@
             ],
             "artist": "Pixel Profligate",
             "wiki-page": "https://inscryption-pvp-wiki.notion.site/Kingfisher-355c40ef59534ec28af8b6e390e6d828?pvs=23",
-            "tags": [
-                "Beast",
-                "Common",
-                "Avian"
-            ]
-        },
-        {
-            "internalName": "Hrokkall",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Hrokkall",
-            "temple": "Beast",
-            "rarity": "Rare",
-            "tribes": [
-            ],
-            "cost": "1 Blood",
-            "power": "1",
-            "health": "1",
-            "flavor": "Vicious in appearance, frail in nature.",
-            "token": "",
-            "sigils": [
-                "Waterborne",
-                "Overclocked"
-            ],
-            "artist": "Pixel Profligate",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Hrokkall-14208c0a1e7c4821aedcaed7455995e8?pvs=23",
             "tags": [
                 "Beast",
                 "Common",
@@ -9744,31 +9744,6 @@
             ]
         },
         {
-            "internalName": "Elk",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Elk",
-            "temple": "Beast",
-            "rarity": "Common",
-            "tribes": [
-                "Hooved"
-            ],
-            "cost": "2 Blood",
-            "power": "2",
-            "health": "4",
-            "flavor": "Hearty form, but flighty nature",
-            "token": "",
-            "sigils": [
-                "Sprinter"
-            ],
-            "artist": "Pixel Profligate",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Elk-bcac5db889ce468395d78775ad7aa2b3?pvs=23",
-            "tags": [
-                "Beast",
-                "Common",
-                "Hooved"
-            ]
-        },
-        {
             "internalName": "Elk Fawn",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Elk Fawn",
@@ -9788,6 +9763,31 @@
             ],
             "artist": "Pixel Profligate",
             "wiki-page": "https://inscryption-pvp-wiki.notion.site/Elk-Fawn-e7f780d64a8f4735b62f9aae1deaaabe?pvs=23",
+            "tags": [
+                "Beast",
+                "Common",
+                "Hooved"
+            ]
+        },
+        {
+            "internalName": "Elk",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Elk",
+            "temple": "Beast",
+            "rarity": "Common",
+            "tribes": [
+                "Hooved"
+            ],
+            "cost": "2 Blood",
+            "power": "2",
+            "health": "4",
+            "flavor": "Hearty form, but flighty nature",
+            "token": "",
+            "sigils": [
+                "Sprinter"
+            ],
+            "artist": "Pixel Profligate",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Elk-bcac5db889ce468395d78775ad7aa2b3?pvs=23",
             "tags": [
                 "Beast",
                 "Common",
@@ -10162,6 +10162,29 @@
             ]
         },
         {
+            "internalName": "Amoeba",
+            "from": "Desaft’s Mod (CTI)",
+            "displayName": "Amoeba",
+            "temple": "Beast",
+            "rarity": "Rare",
+            "tribes": [
+            ],
+            "cost": "2 Bones",
+            "power": "1",
+            "health": "1",
+            "flavor": "Always different, ever changing.",
+            "token": "",
+            "sigils": [
+                "Amorphous"
+            ],
+            "artist": "Pixel Profligate",
+            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Amoeba-fd43dc3c038a4fc1855d7407a802ff27?pvs=23",
+            "tags": [
+                "Beast",
+                "Rare"
+            ]
+        },
+        {
             "internalName": "Ant Queen",
             "from": "Desaft’s Mod (CTI)",
             "displayName": "Ant Queen",
@@ -10185,29 +10208,6 @@
                 "Beast",
                 "Common",
                 "Insectoid"
-            ]
-        },
-        {
-            "internalName": "Amoeba",
-            "from": "Desaft’s Mod (CTI)",
-            "displayName": "Amoeba",
-            "temple": "Beast",
-            "rarity": "Rare",
-            "tribes": [
-            ],
-            "cost": "2 Bones",
-            "power": "1",
-            "health": "1",
-            "flavor": "Always different, ever changing.",
-            "token": "",
-            "sigils": [
-                "Amorphous"
-            ],
-            "artist": "Pixel Profligate",
-            "wiki-page": "https://inscryption-pvp-wiki.notion.site/Amoeba-fd43dc3c038a4fc1855d7407a802ff27?pvs=23",
-            "tags": [
-                "Beast",
-                "Rare"
             ]
         },
         {
